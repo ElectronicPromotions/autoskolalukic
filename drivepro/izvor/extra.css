@@ -959,3 +959,22 @@ main .btn,.fin .btn{white-space:normal!important}
   footer .fgrid>div:last-child{grid-template-columns:1fr!important}
   footer .fgrid div>a{width:auto!important}
 }
+/* ===== Telefon: hero s više zraka ===== */
+@media(max-width:600px){
+  /* zaglavlje: strelica kao čist krug, razmak do logotipa */
+  .bkb{background:transparent!important;width:36px!important;height:36px!important;margin-right:12px!important}
+  .bkb .bki{width:36px!important;height:36px!important;box-shadow:0 4px 10px -4px rgba(0,0,0,.35)}
+  .hd{gap:0}
+  .hd .logo img,.hd .logo svg{max-height:40px;width:auto}
+  /* hero */
+  .hero .wrap,.hero .hg{padding-left:22px!important;padding-right:22px!important}
+  .hero .chip{margin-bottom:6px}
+  .hero h1{font-size:1.75rem!important;line-height:1.18!important;margin:16px 0 20px!important;letter-spacing:-.01em}
+  .hero h1 span{margin-top:.18em!important}
+  .hero p.l{font-size:1rem!important;line-height:1.62!important;margin:0!important}
+  .hero .cta{margin-top:26px!important;gap:12px!important}
+  .hero .cta .btn{min-height:54px;font-size:15px!important}
+  .stage{margin-top:34px!important;gap:22px!important}
+  .stage .chips{gap:10px!important}
+  .stage .fs{padding:12px 12px!important}
+}
