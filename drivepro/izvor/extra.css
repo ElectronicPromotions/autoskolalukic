@@ -905,3 +905,11 @@ main .btn,.fin .btn{white-space:normal!important}
 .hero h1 span{display:inline-block;margin-top:.14em;line-height:1.12;padding-bottom:.1em;background-position:0 0!important}
 .phero h1{line-height:1.16}
 @media(max-width:600px){.hero h1{margin:16px 0 22px!important}.hero h1 span{margin-top:.1em}}
+/* Telefon: dugme za povratak kao mali krug (tekst ostaje za čitače ekrana), ne prekriva sadržaj */
+@media(max-width:600px){
+  .bkf{width:46px;height:46px;padding:0!important;gap:0;justify-content:center;left:12px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .bkf .bkt{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .bkf .bki{width:36px;height:36px}
+  .fq summary{padding:14px 46px 14px 0!important}
+}
+@media(max-width:599px){.appk-a .btn{flex:1 1 100%}}

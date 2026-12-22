@@ -276,3 +276,29 @@ footer{margin-top:96px;background:var(--g);color:#fff}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .btn.btn-d{background:var(--g)}.btn.btn-d:hover{background:#000}
 @media(max-width:900px){.appb{width:100%}.appb .btn{flex:1 1 140px}}
+/* Crteži školskih auta umjesto praznih okvira za fotografije */
+.carill{display:block;width:100%;height:auto}
+.hero-cars{display:grid;gap:14px;background:#EFEBE4;border-radius:4px;padding:28px 24px 18px}
+.hero-cars .hc{display:flex;flex-direction:column;align-items:center;gap:2px}
+.hero-cars .hc span{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--g2)}
+.hero-cars .hc.lk span::before,.hero-cars .hc.dp span::before{content:"";display:inline-block;width:10px;height:10px;margin-right:8px;background:var(--o)}
+.hero-cars .hc.dp span::before{background:var(--g)}
+.sc-car{margin-top:22px;background:#EFEBE4;border-radius:4px;padding:20px 18px 10px}
+.foto.ini{font-size:30px;font-weight:800;letter-spacing:.02em;color:#fff;background:#2C3139}
+.foto.ini.lukic{background:var(--o)}
+/* Telefon: bez praznih okvira, kompaktniji raspored */
+@media (max-width:600px){
+  .hero{padding-top:28px!important;padding-bottom:28px!important;gap:24px!important}
+  .hero-cars{grid-template-columns:1fr 1fr;gap:10px;padding:16px 10px 10px}
+  .hero-cars .hc span{font-size:10.5px;letter-spacing:.04em;text-align:center}
+  .hero-cars .hc span::before{width:8px!important;height:8px!important;margin-right:5px!important}
+  .sc-car{margin-top:16px;padding:14px 10px 6px}
+  .kc{display:block!important}
+  .kc-ph{display:none!important}
+  .foto.ini{font-size:24px}
+}
+@media (max-width:600px){
+  .school .cats{margin-bottom:0}
+  .school .sbtn-full{top:0;margin-top:22px}
+  .school+.school{margin-top:48px}
+}

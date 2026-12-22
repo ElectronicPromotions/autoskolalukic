@@ -2,6 +2,7 @@
 """Generator sajta Autoškole Brčko.  Pokretanje:  cd izvor && python3 build.py
 Sve podatke o školama mijenjaš u rječniku SKOLE ispod. Prazno ('' ili []) = prikazuje se "uskoro"."""
 import os, json, html, urllib.parse
+import auti as AUTI
 
 DOMAIN = 'https://autoskolebrcko.com'
 LUKIC = '/autoskolalukic'                              # Lukić sajt je dio ovog sajta
@@ -19,6 +20,7 @@ SKOLE = {
         'email': '',
         'radno': '',
         'facebook': 'https://www.facebook.com/profile.php?id=100063644798651',
+        'facebook_prozor': False,
         'kategorije': ['A', 'B', 'C1', 'C', 'CE', 'D'],
         'opis': '25 godina iskustva. Teorijsku nastavu drži doktor nauka iz oblasti saobraćaja. Moguće plaćanje na rate.',
         'boja': '#C2410C',
@@ -73,6 +75,20 @@ PIN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="curre
 IMG = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-8 8"/></svg>'
 PERSON = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>'
 LOGO = '<svg width="28" height="39" viewBox="19 2 83 116" aria-hidden="true"><g transform="translate(2 0)"><path d="M30 59V15H60A22 22 0 0 1 60 59Z" fill="none" stroke="#1F2329" stroke-width="18"/><path d="M30 59H64A23 23 0 0 1 64 105H30Z" fill="none" stroke="#C2410C" stroke-width="18"/><path d="M30 59V15H60A22 22 0 0 1 60 59" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="5 5"/><path d="M30 59H64A23 23 0 0 1 64 105H30Z" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="5 5"/></g></svg>'
+
+def car_symbols():
+    """Simboli oba školska auta (jedinstveni id-jevi da se ne sudaraju na istoj stranici)."""
+    out = ''
+    for sfx, model, c in [('lk', 'troc', AUTI.LUKIC), ('dp', 'arona', AUTI.DRIVEPRO)]:
+        s = AUTI.symbol(model, c)
+        for a in ('carsym', 'cb', 'cg', 'cr'):
+            s = s.replace(f'id="{a}"', f'id="{a}_{sfx}"').replace(f'url(#{a})', f'url(#{a}_{sfx})')
+        out += s
+    return out
+
+def car(sfx, label):
+    return (f'<svg class="carill" viewBox="0 {AUTI.VB_Y} {AUTI.W} {AUTI.VB_H}" role="img" aria-label="{e(label)}">'
+            f'<use href="#carsym_{sfx}" width="{AUTI.W}" height="{AUTI.H}"/></svg>')
 
 def slot(title, sub, cls=''):
     return f'<div class="slot {cls}" role="img" aria-label="{e(title)}: {e(sub)}">{IMG}<b>{e(title)}</b><span>{e(sub)}</span></div>'
@@ -159,7 +175,7 @@ def home():
         opis = f'<p class="sd">{e(s["opis"])}</p>' if s['opis'] else ''
         return f'''<article class="school">
 <h3 class="d"><i style="background:{s["boja"]}"></i>{e(s["naziv"])}</h3>
-{slot('Fotografija', 'Vozilo ili tim, ' + s['naziv'], 'sc-slot')}
+<div class="sc-car">{car('lk' if key == 'lukic' else 'dp', 'Školsko vozilo, ' + s['naziv'])}</div>
 {opis}
 <div class="cts">{school_contacts(s)}</div>
 <div class="cats"><small>Kategorije</small>{cats}</div>
@@ -181,7 +197,7 @@ def home():
     # tim
     tim = []
     for ime, tit, opis, sk, link in TIM:
-        tim.append(f'''<li><a href="{link}"><div class="foto">{PERSON}<span>Fotografija</span><span class="tit">{e(tit)}</span></div>
+        tim.append(f'''<li><a href="{link}"><div class="foto ini {sk.split()[0]}" aria-hidden="true">{"".join(w[0] for w in ime.split()[:2])}<span class="tit">{e(tit)}</span></div>
 <div class="t"><b>{e(ime)}</b><span class="r">{e(opis)}</span><em class="{sk}">{' · '.join(SKOLE[x]["naziv"].split()[-1] for x in sk.split())}</em></div></a></li>''')
     koraci = ''.join(f'<li><span class="n d">{i}</span><div><h3>{e(t)}</h3><p>{e(d)}</p></div></li>' for i, (t, d) in enumerate(KORACI, 1))
     def fbhead(s, txt):
@@ -190,7 +206,9 @@ def home():
         if not s['facebook']:
             return ''
         return f'''<div class="fbw">{fbhead(s, 'Uživo sa Facebooka')}<iframe title="Objave {e(s['naziv'].replace('Autoškola', 'Autoškole'))} na Facebooku" data-fb="{urllib.parse.quote(s['facebook'], safe='')}" height="640" scrolling="no" frameborder="0" allowfullscreen="true" allow="clipboard-write; encrypted-media; picture-in-picture; web-share" loading="lazy"></iframe></div>'''
-    fb = fbframe(L)
+    def fbkartica(s, naziv, ig, tekst):
+        return f'<div class="fbw fbcard">{fbhead(s, "Facebook")}<div class="fbc"><b>{naziv} na Facebooku</b><p>{tekst}</p><div class="fbb"><a class="btn" href="{s["facebook"]}" target="_blank" rel="noopener">Otvori Facebook</a><a class="btn alt" href="https://www.instagram.com/{ig}" target="_blank" rel="noopener">Instagram</a></div></div></div>'
+    fb = fbframe(L) if L.get('facebook_prozor', True) else fbkartica(L, 'Autoškola Lukić', 'autoskolalukic', 'Obavještenja o upisu, terminima i ispitima, kao i čestitke kandidatima, objavljuju se na Facebooku i Instagramu škole.')
     if D['facebook'] and not D.get('facebook_prozor', True):
         dcard = f'<div class="fbw fbcard">{fbhead(D, "Facebook")}<div class="fbc"><b>Autoškola DrivePro na Facebooku</b><p>Obavještenja o upisu, terminima i ispitima objavljuju se na Facebook stranici i Instagramu škole.</p><div class="fbb"><a class="btn" href="{D["facebook"]}" target="_blank" rel="noopener">Otvori Facebook stranicu</a><a class="btn alt" href="https://www.instagram.com/driveproautoskola" target="_blank" rel="noopener">Instagram</a></div></div></div>'
     else:
@@ -217,7 +235,7 @@ def home():
 </div>
 <a class="link" href="#kategorije" style="display:inline-block;margin-top:22px">Pogledaj kategorije</a>
 </div>
-{slot('Fotografija', 'Tim ili vozila obje škole', 'hero-slot')}
+<div class="hero-cars">{car_symbols()}<div class="hc lk">{car('lk', 'Školsko vozilo Autoškole Lukić')}<span>Autoškola Lukić</span></div><div class="hc dp">{car('dp', 'Školsko vozilo Autoškole DrivePro')}<span>Autoškola DrivePro</span></div></div>
 </section>
 
 <div class="strip">
