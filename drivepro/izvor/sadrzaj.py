@@ -36,8 +36,8 @@ def side(path, title='Kategorije', links=None):
     ls = ''.join(f'<a href="{p}"{ac if p == path else ""}>{n}</a>' for p, n in links)
     return f'''<aside class="side">
   <div class="scard"><h3>Upis i informacije</h3><p>{ADR}, Brčko. Pozovi i dogovori upis, termine vožnje i rate.</p>
-    <a href="tel:+38765803456" class="btn btn-y">📞 Dalibor 065 803 456</a>
-    <a href="tel:+38765858411" class="btn btn-g">📞 Vladana 065 858 411</a></div>
+    <a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a>
+    <a href="tel:+38765858411" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Vladana 065 858 411</a></div>
   <nav class="sl" aria-label="{title}"><h3>{title}</h3>{ls}</nav>
   <nav class="sl" aria-label="Korisno"><h3>Korisno</h3><a href="/upis/">Kako do vozačke dozvole</a><a href="/pitanja/">Česta pitanja</a></nav>
 </aside>'''
@@ -58,7 +58,7 @@ def faq_block(qa, title='Česta pitanja', alt=False):
     for i, (q, a) in enumerate(qa):
         out.append(f'<details class="fq"{" open" if i == 0 else ""}><summary><span class="fn">{i+1:02d}</span><span>{q}</span></summary><p>{a}</p></details>')
     return f'''<section class="sec{" alt" if alt else ""}"><div class="wrap faqw">
-<aside class="faqa rvl"><div class="qm" aria-hidden="true">?</div><h2>{title}</h2><p>Ako nešto nije jasno, nazovi nas. Odgovaramo na sva pitanja prije upisa.</p><a href="tel:+38765803456" class="btn btn-y">📞 065 803 456</a></aside>
+<aside class="faqa rvl"><div class="qm" aria-hidden="true">?</div><h2>{title}</h2><p>Ako nešto nije jasno, nazovi nas. Odgovaramo na sva pitanja prije upisa.</p><a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a></aside>
 <div class="faq rvl">{"".join(out)}</div></div></section>'''
 
 
@@ -88,7 +88,7 @@ def gal_html(items):
 def gal_block():
     if GAL:
         return f'<div class="gal rvl">{gal_html(GAL)}</div>'
-    return f'''<div class="igcta rvl"><div class="igi" aria-hidden="true">📸</div><div><h2 class="igh">Naše kandidate objavljujemo na Instagramu</h2><p>Položeni ispiti, čestitke i trenuci sa obuke su na profilu <b>@driveproautoskola</b>.</p></div><a class="btn btn-y" href="{IG}" target="_blank" rel="noopener">Otvori Instagram →</a></div>'''
+    return f'''<div class="igcta rvl"><div class="igi" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></div><div><h2 class="igh">Naše kandidate objavljujemo na Instagramu</h2><p>Položeni ispiti, čestitke i trenuci sa obuke su na profilu <b>@driveproautoskola</b>.</p></div><a class="btn btn-y" href="{IG}" target="_blank" rel="noopener">Otvori Instagram</a></div>'''
 
 
 # ---------------------------------------------------------------- HOME
@@ -139,19 +139,19 @@ def home():
   <div class="orb o1"></div><div class="orb o2"></div>
   <div class="wrap hg">
     <div>
-      <span class="chip">🚦 Prva stanica do vozačke</span>
+      <span class="chip">Prva stanica do vozačke</span>
       <h1>Autoškola DrivePro u Brčkom<br><span>Teorija je besplatna.</span></h1>
       <p class="l">Vozačka dozvola A, B, C1, C, CE i D kategorije u Brčkom. Teoretska nastava bez naplate, plaćanje u do 5 rata, a termine vožnje i ispita biraš sam.</p>
       <div class="cta">
-        <a href="/kontakt/" class="btn btn-y">Zakaži obuku →</a>
-        <a href="tel:+38765803456" class="btn btn-g">📞 065 803 456</a>
+        <a href="/kontakt/" class="btn btn-y">Zakaži obuku</a>
+        <a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a>
       </div>
     </div>
     <div class="stage" id="stage">
       <div class="hcard">
         <div class="hav" aria-hidden="true"><span class="av b">DV</span><span class="av y">VV</span></div>
         <div class="hx"><span class="hk">Tvoji instruktori</span><p class="hn">Dalibor i Vladana Vujadinović</p><p class="hs">Diplomirani inženjeri saobraćaja</p></div>
-        <div class="hr"><span>📍 {ADR}, Brčko</span><a class="hl" href="/instruktori/">Upoznaj instruktore →</a></div>
+        <div class="hr"><span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> {ADR}, Brčko</span><a class="hl" href="/instruktori/">Upoznaj instruktore →</a></div>
       </div>
       <div class="car" id="car" role="img" aria-label="Školski automobil Autoškole DrivePro Brčko, tel. 065 803 456"><svg class="carsvg" viewBox="0 14 600 242" aria-hidden="true"><use href="#carsym" x="0" y="0" width="600" height="260"/></svg><i class="whl" style="left:16.833%;top:65.702%;width:10.333%;height:25.620%"><svg viewBox="-27 -27 54 54" aria-hidden="true"><circle r="27" fill="url(#cr)"/><circle r="24" fill="#3d4450"/><g stroke="#e3e7ec" stroke-width="3.6" stroke-linecap="round"><path d="M0 -24V-7" transform="rotate(-9)"/><path d="M0 -24V-7" transform="rotate(9)"/><path d="M0 -24V-7" transform="rotate(63)"/><path d="M0 -24V-7" transform="rotate(81)"/><path d="M0 -24V-7" transform="rotate(135)"/><path d="M0 -24V-7" transform="rotate(153)"/><path d="M0 -24V-7" transform="rotate(207)"/><path d="M0 -24V-7" transform="rotate(225)"/><path d="M0 -24V-7" transform="rotate(279)"/><path d="M0 -24V-7" transform="rotate(297)"/></g><circle r="27" fill="none" stroke="#c4cad3" stroke-width="2.5"/><circle r="7.5" fill="#d9dee5"/><circle r="3.2" fill="#5b6472"/></svg></i><i class="whl" style="left:71.167%;top:65.702%;width:10.333%;height:25.620%"><svg viewBox="-27 -27 54 54" aria-hidden="true"><circle r="27" fill="url(#cr)"/><circle r="24" fill="#3d4450"/><g stroke="#e3e7ec" stroke-width="3.6" stroke-linecap="round"><path d="M0 -24V-7" transform="rotate(-9)"/><path d="M0 -24V-7" transform="rotate(9)"/><path d="M0 -24V-7" transform="rotate(63)"/><path d="M0 -24V-7" transform="rotate(81)"/><path d="M0 -24V-7" transform="rotate(135)"/><path d="M0 -24V-7" transform="rotate(153)"/><path d="M0 -24V-7" transform="rotate(207)"/><path d="M0 -24V-7" transform="rotate(225)"/><path d="M0 -24V-7" transform="rotate(279)"/><path d="M0 -24V-7" transform="rotate(297)"/></g><circle r="27" fill="none" stroke="#c4cad3" stroke-width="2.5"/><circle r="7.5" fill="#d9dee5"/><circle r="3.2" fill="#5b6472"/></svg></i></div>
       <div class="chips">
@@ -176,17 +176,17 @@ def home():
       <li><b>{ADR}</b><span>Brčko, 065 803 456</span></li>
     </ul>
     <div class="g4 rvl">
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🗓️</div><h3>Ti biraš termine</h3><p>Termine časova vožnje i ispita biraš sam, pa se obuka uklapa u školu ili posao.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🎓</div><h3>Stručni instruktori</h3><p>Obuku vode Dalibor i Vladana Vujadinović, diplomirani inženjeri saobraćaja.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🤝</div><h3>Bez straha od vožnje</h3><p>Individualan pristup i radionice za prevazilaženje straha od vožnje. Svaka greška dobije objašnjenje, a ne ukor.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">💳</div><h3>Besplatna teorija i rate</h3><p>Teoretska nastava je besplatna, a ostatak obuke možeš platiti u do 5 rata.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3>Ti biraš termine</h3><p>Termine časova vožnje i ispita biraš sam, pa se obuka uklapa u školu ili posao.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h3>Stručni instruktori</h3><p>Obuku vode Dalibor i Vladana Vujadinović, diplomirani inženjeri saobraćaja.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Bez straha od vožnje</h3><p>Individualan pristup i radionice za prevazilaženje straha od vožnje. Svaka greška dobije objašnjenje, a ne ukor.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Besplatna teorija i rate</h3><p>Teoretska nastava je besplatna, a ostatak obuke možeš platiti u do 5 rata.</p></div>
     </div>
     <p class="ctr"><a class="more-link" href="/o-nama/">Više o Autoškoli DrivePro →</a></p>
     <div class="quick rvl">
       <div><h3>Brzi upis, javi nam se danas</h3><p>{ADR}, Brčko. Pozovi i dogovori upis, termine vožnje i rate.</p></div>
-      <a href="tel:+38765803456" class="btn btn-y">📞 Dalibor</a>
-      <a href="tel:+38765858411" class="btn btn-y">📞 Vladana</a>
-      <a target="_blank" rel="noopener" href="{MAPS}" class="btn btn-g">🧭 Navigacija</a>
+      <a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor</a>
+      <a href="tel:+38765858411" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Vladana</a>
+      <a target="_blank" rel="noopener" href="{MAPS}" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></svg> Navigacija</a>
     </div>
   </div>
 </section>
@@ -200,7 +200,7 @@ def home():
       <div class="card step tilt"><i class="gl"></i><h3>Teorija</h3><p>Besplatna teoretska nastava i probni testovi.</p></div>
       <div class="card step tilt"><i class="gl"></i><h3>Vožnja</h3><p>Časovi u terminima koje biraš sam.</p></div>
       <div class="card step tilt"><i class="gl"></i><h3>Ispit</h3><p>Podrška sve do polaganja.</p></div>
-      <div class="card step tilt"><i class="gl"></i><h3>Dozvola 🎉</h3><p>Položen ispit i vozačka u rukama. Spreman si za samostalnu i sigurnu vožnju.</p></div>
+      <div class="card step tilt"><i class="gl"></i><h3>Dozvola</h3><p>Položen ispit i vozačka u rukama. Spreman si za samostalnu i sigurnu vožnju.</p></div>
     </div>
     <p class="ctr"><a class="more-link" href="/upis/">Detaljan vodič: dokumenti, ispiti i časovi →</a></p>
   </div>
@@ -261,10 +261,10 @@ def home():
     <h2 class="t rvl">Autoškola DrivePro: <em>kontakt i lokacija</em></h2>
     <div class="ct rvl">
       <div class="card tilt"><i class="gl"></i>
-        <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>{ADR}, 76100 Brčko</b></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Dalibor: upis, informacije i časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Vladana: informacije i teorijska nastava</small><a href="tel:+38765858411"><b>065 858 411</b></a></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📸</div><div><small>Instagram</small><a href="{IG}" target="_blank" rel="noopener"><b>@driveproautoskola</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Adresa</small><b>{ADR}, 76100 Brčko</b></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Dalibor: upis, informacije i časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Vladana: informacije i teorijska nastava</small><a href="tel:+38765858411"><b>065 858 411</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></div><div><small>Instagram</small><a href="{IG}" target="_blank" rel="noopener"><b>@driveproautoskola</b></a></div></div>
       </div>
       <div class="map">
         <iframe title="Mapa: Autoškola DrivePro, {ADR}, Brčko" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAPS_EMBED}"></iframe>
@@ -275,7 +275,7 @@ def home():
 </section>
 
 <section class="rate-band" aria-label="Besplatna teorija i plaćanje na rate">
-  <div class="wrap"><p><b>💳 Teorija besplatna, obuka u do 5 rata.</b> Uslove dogovaramo pri upisu.</p><a href="tel:+38765803456" class="btn btn-y">📞 065 803 456</a></div>
+  <div class="wrap"><p><b><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg> Teorija besplatna, obuka u do 5 rata.</b> Uslove dogovaramo pri upisu.</p><a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a></div>
 </section>'''
     return dict(path='/', home=True, prio='1.0', freq='weekly',
                 title=HOME_TITLE,
@@ -353,7 +353,7 @@ def b_kat():
 <li>Prije ispita se naspavaj i dođi ranije. Mirna glava je pola položenog ispita.</li>
 </ul>
 {MLADI}
-<p><a class="btn btn-y" href="/kontakt/">Upiši B kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši B kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu upisati B kategoriju?', 'Vozačku dozvolu B kategorije možeš dobiti sa navršenih 18 godina. U proces obuke možeš ući tri mjeseca prije 18. rođendana, a upisati se možeš i ranije. Za detalje nazovi 065 803 456.'),
         ('Da li je teoretska nastava besplatna?', 'Jeste. Teoretska nastava u Autoškoli DrivePro je besplatna. Cijenu ostatka obuke i šta tačno obuhvata saznaješ pri upisu.'),
@@ -365,7 +365,7 @@ def b_kat():
     return kat_page('/b-kategorija/', 'B', 'Vozačka dozvola B kategorije u Brčkom | Autoškola DrivePro',
                     'Obuka za B kategoriju u Brčkom: besplatna teoretska nastava, 35 časova vožnje u terminima po tvom izboru i plaćanje do 5 rata. DrivePro, 065 803 456.',
                     'B kategorija <span>u Brčkom</span>', 'Vozačka dozvola za automobil, od upisa do položenog ispita. Besplatna teoretska nastava, 35 časova vožnje i plaćanje u do 5 rata.',
-                    '🚗 Najtraženija kategorija',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg> Najtraženija kategorija',
                     [('18', 'godina, minimalna starost'), ('35', 'časova vožnje'), ('0 KM', 'teoretska nastava'), ('do 5', 'rata za plaćanje')],
                     prose, faq, 'Obuka za B kategoriju u Brčkom', 'Besplatna teoretska nastava, prva pomoć, 35 časova vožnje i priprema za vozački ispit B kategorije u Autoškoli DrivePro, Brčko.')
 
@@ -402,7 +402,7 @@ def a_kat():
 <li>Već imaš B kategoriju? Pitaj nas šta te tačno čeka.</li>
 </ul>
 {MLADI}
-<p><a class="btn btn-y" href="/kontakt/">Upiši A kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši A kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu upisati obuku za motocikl?', 'Za kategoriju A zakon u BiH propisuje najmanje 18 godina, a za potkategoriju A1, lake motocikle, najmanje 16 godina.'),
         ('Moram li imati svoju opremu?', 'Kaciga je obavezna, a preporučujemo i rukavice, jaknu, duge pantalone i obuću koja štiti zglob. Detalje dogovaramo pri upisu.'),
@@ -411,7 +411,7 @@ def a_kat():
     return kat_page('/a-kategorija/', 'A', 'A kategorija Brčko, obuka za motocikl | Autoškola DrivePro',
                     'Vozačka dozvola za motocikl (A kategorija) u Brčkom: uslovi od 18 godina, poligon, vožnja u saobraćaju, besplatna teorija i plaćanje do 5 rata. DrivePro.',
                     'A kategorija, <span>motocikli</span>', 'Obuka za motocikl u Brčkom: poligon, vožnja u saobraćaju i besplatna teoretska nastava. Sigurno, strpljivo i bez pritiska.',
-                    '🏍️ Motocikli',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l2.5 11.5M5.5 17.5 9 11h7l-3.5 6.5"/></svg> Motocikli',
                     [('18', 'godina za kategoriju A'), ('16', 'godina za potkategoriju A1'), ('0 KM', 'teoretska nastava'), ('do 5', 'rata za plaćanje')],
                     prose, faq, 'Obuka za A kategoriju (motocikl) u Brčkom', 'Teorija, poligon i vožnja u saobraćaju za vozačku dozvolu A kategorije u Autoškoli DrivePro, Brčko.')
 
@@ -462,7 +462,7 @@ def c_kat():
 <li>Termine vožnje i ispita biraš sam, pa obuku lakše uklopiš uz posao.</li>
 <li>Plaćanje u do 5 rata, što je posebno važno kod obimnije obuke.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši C1 ili C kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši C1 ili C kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu voziti kamion?', 'Prema zakonu u BiH, potkategoriju C1 možeš dobiti sa 18, a kategoriju C sa 21 godinom.'),
         ('Treba li mi B kategorija prije C?', 'Za C kategoriju potrebna je prethodno položena B ili C1 kategorija. Sa B kategorijom polažeš ispit iz propisa i praktični dio, uz 20 časova vožnje. Sa C1 polažeš samo praktični dio, uz 8 časova vožnje.'),
@@ -471,7 +471,7 @@ def c_kat():
     return kat_page('/c-kategorija/', 'C', 'C1 i C kategorija Brčko, vozačka za kamion | Autoškola DrivePro',
                     'Obuka za C1 i C kategoriju (kamion) u Brčkom: C od 21 godine, uz B ili C1. Sa B kategorijom 20 časova vožnje, sa C1 samo 8. Plaćanje do 5 rata.',
                     'C1 i C kategorija, <span>teretna vozila</span>', 'Vozačka dozvola za kamion u Brčkom. Ako već imaš B kategoriju, čeka te 20 časova vožnje, a ako imaš C1, samo 8.',
-                    '🚚 Teretna vozila',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3"/><path d="M14 8h4l4 4v5h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg> Teretna vozila',
                     [('21', 'godina za C'), ('B ili C1', 'potrebna prethodno'), ('20', 'časova vožnje uz B'), ('do 5', 'rata za plaćanje')],
                     prose, faq, 'Obuka za C1 i C kategoriju (kamion) u Brčkom', 'Teorija, poligon i vožnja za vozačku dozvolu C1 i C kategorije u Autoškoli DrivePro, Brčko.')
 
@@ -505,7 +505,7 @@ def ce_kat():
 <li>Obuku vode diplomirani inženjeri saobraćaja.</li>
 <li>Plaćanje u do 5 rata.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši CE kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši CE kategoriju</a></p>'''
     faq = [
         ('Mogu li upisati CE ako još nemam C kategoriju?', 'Ne možeš. Prema zakonu u BiH, vozačku dozvolu za CE kategoriju mogu dobiti samo vozači koji već imaju C kategoriju. Možemo te voditi kroz C, pa onda CE.'),
         ('Koliko godina moram imati za CE?', 'Zakon propisuje najmanje 21 godinu za kategorije C i CE.'),
@@ -514,7 +514,7 @@ def ce_kat():
     return kat_page('/ce-kategorija/', 'CE', 'CE kategorija Brčko, kamion s prikolicom | Autoškola DrivePro',
                     'Obuka za CE kategoriju u Brčkom: uslov je C kategorija i 21 godina. Spajanje prikolice, manevrisanje, ispit i plaćanje do 5 rata. Autoškola DrivePro.',
                     'CE kategorija, <span>kamion s prikolicom</span>', 'Za vozače koji već imaju C kategoriju: obuka za skup vozila u Brčkom, od spajanja prikolice do položenog ispita.',
-                    '🚛 Skup vozila',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3"/><path d="M14 8h4l4 4v5h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg> Skup vozila',
                     [('C', 'kategorija je preduslov'), ('21', 'godina minimalno'), ('do 5', 'rata za plaćanje'), ('Uz posao', 'termine biraš sam')],
                     prose, faq, 'Obuka za CE kategoriju (kamion s prikolicom) u Brčkom', 'Obuka za vozačku dozvolu CE kategorije, skup vozila, u Autoškoli DrivePro, Brčko.')
 
@@ -549,7 +549,7 @@ def d_kat():
 <li>Termine vožnje i ispita biraš sam, pa obuku lakše uklopiš uz posao.</li>
 <li>Plaćanje u do 5 rata.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši D kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši D kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu voziti autobus?', 'Prema zakonu u BiH, kategoriju D možeš dobiti sa najmanje 24 godine, a potkategoriju D1 sa 21 godinom.'),
         ('Koju dozvolu moram imati prije D kategorije?', 'D kategoriju mogu dobiti vozači koji najmanje dvije godine imaju vozačku dozvolu kategorije B, C ili potkategorije D1.'),
@@ -558,7 +558,7 @@ def d_kat():
     return kat_page('/d-kategorija/', 'D', 'D kategorija Brčko, vozačka za autobus | Autoškola DrivePro',
                     'Obuka za D kategoriju (autobus) u Brčkom: uslovi su 24 godine i dvije godine B, C ili D1. Teorija, vožnja, ispit i plaćanje do 5 rata. Autoškola DrivePro.',
                     'D kategorija, <span>autobusi</span>', 'Vozačka dozvola za autobus u Brčkom: obuka sa naglaskom na sigurnost putnika, od teorije do ispita, uz plaćanje u do 5 rata.',
-                    '🚌 Prevoz putnika',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 18v3M16 18v3"/></svg> Prevoz putnika',
                     [('24', 'godine za kategoriju D'), ('2 god.', 'prethodno B, C ili D1'), ('21', 'godina za D1'), ('do 5', 'rata za plaćanje')],
                     prose, faq, 'Obuka za D kategoriju (autobus) u Brčkom', 'Obuka za vozačku dozvolu D kategorije u Autoškoli DrivePro, Brčko.')
 
@@ -597,7 +597,7 @@ def kategorije():
     return dict(path='/kategorije/', title='Kategorije A, B, C1, C, CE i D u Brčkom | Autoškola DrivePro',
                 desc='Sve kategorije vozačke dozvole u Autoškoli DrivePro Brčko: A, B, C1, C, CE i D. Minimalna starost, uslovi i obuka za svaku kategoriju na jednom mjestu.',
                 crumbs=[('/', 'Početna'), ('/kategorije/', 'Kategorije')], prio='0.9', page_type='CollectionPage',
-                hero=dict(chip='🚦 A · B · C1 · C · CE · D', h1='Kategorije vozačke dozvole <span>u Brčkom</span>',
+                hero=dict(chip='A · B · C1 · C · CE · D', h1='Kategorije vozačke dozvole <span>u Brčkom</span>',
                           lead='Od motocikla do autobusa. U Autoškoli DrivePro obučavamo kandidate za šest kategorija. Pogledaj uslove i odaberi svoju.', big='ABC'),
                 body=body)
 
@@ -633,11 +633,11 @@ def o_nama():
 
 <h2>Gdje smo</h2>
 <p>Nalazimo se u ulici <strong>{ADR}, 76100 Brčko</strong>. Za upis, informacije i časove vožnje zovi Dalibora na {TD}, a Vladanu na {TV}. Sve kontakt informacije i mapa su na stranici <a href="/kontakt/">Kontakt</a>.</p>
-<p><a class="btn btn-y" href="/kontakt/">Dogovori upis →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Dogovori upis</a></p>'''
     return dict(path='/o-nama/', title='O nama | Autoškola DrivePro Brčko, Hasana Bećirevića 3',
                 desc='Autoškola DrivePro u Brčkom: diplomirani inženjeri saobraćaja, besplatna teoretska nastava, plaćanje do 5 rata i kategorije A, B, C1, C, CE i D.',
                 crumbs=[('/', 'Početna'), ('/o-nama/', 'O nama')], page_type='AboutPage',
-                hero=dict(chip='🚗 Prva stanica do vozačke', h1='O Autoškoli DrivePro: <span>prva stanica do vozačke</span>',
+                hero=dict(chip='Prva stanica do vozačke', h1='O Autoškoli DrivePro: <span>prva stanica do vozačke</span>',
                           lead='Diplomirani inženjeri saobraćaja, besplatna teoretska nastava i termini vožnje po tvom izboru. Upoznaj Autoškolu DrivePro iz Brčkog.', big='DP'),
                 body=art(prose, side('/o-nama/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava'), ('/galerija/', 'Galerija'), ('/novosti/', 'Novosti')])))
 
@@ -646,8 +646,8 @@ def o_nama():
 def instruktori():
     body = '''<section class="sec"><div class="wrap">
 <div class="team rvl" style="margin-top:0">
-<div class="card tilt" id="dalibor"><i class="gl"></i><div class="av b">DV</div><div><h2 style="font-weight:800;font-size:1.15rem">Dalibor Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · instruktor vožnje · upis i informacije</p><a class="ph" href="tel:+38765803456">📞 065 803 456</a></div></div>
-<div class="card tilt" id="vladana"><i class="gl"></i><div class="av y">VV</div><div><h2 style="font-weight:800;font-size:1.15rem">Vladana Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · predavač teorijske nastave i instruktor B kategorije</p><a class="ph" href="tel:+38765858411">📞 065 858 411</a></div></div>
+<div class="card tilt" id="dalibor"><i class="gl"></i><div class="av b">DV</div><div><h2 style="font-weight:800;font-size:1.15rem">Dalibor Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · instruktor vožnje · upis i informacije</p><a class="ph" href="tel:+38765803456"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a></div></div>
+<div class="card tilt" id="vladana"><i class="gl"></i><div class="av y">VV</div><div><h2 style="font-weight:800;font-size:1.15rem">Vladana Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · predavač teorijske nastave i instruktor B kategorije</p><a class="ph" href="tel:+38765858411"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 858 411</a></div></div>
 </div></div></section>''' + art(f'''
 <h2>Dalibor <em>Vujadinović</em></h2>
 <p class="lead">Diplomirani inženjer saobraćaja i instruktor vožnje u Autoškoli DrivePro. Vodi praktičnu obuku i termine časova vožnje. Njegov broj je glavni broj autoškole za upis i informacije.</p>
@@ -667,15 +667,15 @@ def instruktori():
 <li><strong>Teorija i vožnja.</strong> Predaje teorijsku nastavu i vodi obuku za B kategoriju.</li>
 </ul>
 <p>Kontakt: {TV}.</p>
-<p><a class="btn btn-y" href="/kontakt/">Upiši se kod nas →</a></p>''', side('/instruktori/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava')]), alt=True)
+<p><a class="btn btn-y" href="/kontakt/">Upiši se kod nas</a></p>''', side('/instruktori/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava')]), alt=True)
     ld = [{"@type": "Person", "@id": DOMAIN + "/instruktori/#dalibor", "name": "Dalibor Vujadinović", "jobTitle": "Instruktor vožnje, dipl. inž. saobraćaja", "telephone": "+387 65 803 456", "worksFor": ORG, "url": DOMAIN + "/instruktori/#dalibor"},
           {"@type": "Person", "@id": DOMAIN + "/instruktori/#vladana", "name": "Vladana Vujadinović", "jobTitle": "Predavač teorijske nastave i instruktor B kategorije, dipl. inž. saobraćaja", "telephone": "+387 65 858 411", "worksFor": ORG, "knowsAbout": ["Bezbjednost saobraćaja", "Saobraćajni propisi", "Obuka vozača"], "url": DOMAIN + "/instruktori/#vladana"}]
     return dict(path='/instruktori/', title='Instruktori Autoškole DrivePro Brčko | Dalibor i Vladana Vujadinović',
                 desc='Upoznaj instruktore Autoškole DrivePro u Brčkom: Dalibor i Vladana Vujadinović, diplomirani inženjeri saobraćaja. Vožnja, besplatna teorija i upis.',
                 crumbs=[('/', 'Početna'), ('/instruktori/', 'Instruktori')], ld=ld,
-                hero=dict(chip='🎓 Ljudi koji te uče', h1='Instruktori <span>Autoškole DrivePro</span>',
+                hero=dict(chip='Ljudi koji te uče', h1='Instruktori <span>Autoškole DrivePro</span>',
                           lead='Diplomirani inženjeri saobraćaja koji te uče, a ne samo ispituju. Strpljivo, individualno i bez pritiska.', big='DV',
-                          cta='<a href="tel:+38765803456" class="btn btn-y">📞 Dalibor 065 803 456</a><a href="tel:+38765858411" class="btn btn-g">📞 Vladana 065 858 411</a>'),
+                          cta='<a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a><a href="tel:+38765858411" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Vladana 065 858 411</a>'),
                 body=body)
 
 
@@ -720,9 +720,9 @@ def teorija():
     return dict(path='/teorijska-nastava/', title='Besplatna teorijska nastava za vozački ispit u Brčkom | DrivePro',
                 desc='Besplatna teoretska nastava za vozački ispit u Brčkom: propisi i znakovi kod diplomiranog inženjera saobraćaja, probni testovi i prva pomoć. Autoškola DrivePro.',
                 crumbs=[('/', 'Početna'), ('/teorijska-nastava/', 'Teorijska nastava')],
-                hero=dict(chip='🎓 Teoretska nastava besplatna', h1='Teorijska nastava <span>u Brčkom</span>',
+                hero=dict(chip='Teoretska nastava besplatna', h1='Teorijska nastava <span>u Brčkom</span>',
                           lead='Saobraćajni propisi kod diplomiranog inženjera saobraćaja, bez naplate. Gradivo učiš s razumijevanjem, ne napamet.', big='0 KM',
-                          cta='<a href="/upis/" class="btn btn-y">Kako se upisati →</a><a href="tel:+38765803456" class="btn btn-g">📞 065 803 456</a>'),
+                          cta='<a href="/upis/" class="btn btn-y">Kako se upisati</a><a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a>'),
                 body=art(prose, side('/teorijska-nastava/')),
                 ld=[svc('Besplatna teorijska nastava za kandidate za vozače u Brčkom', '/teorijska-nastava/', 'Besplatna predavanja iz poznavanja propisa o bezbjednosti saobraćaja u Autoškoli DrivePro, Brčko.')])
 
@@ -757,7 +757,7 @@ def upis():
 <h2>6. Časovi vožnje</h2>
 <p>Za B kategoriju 35 časova vožnje sa strpljivim instruktorom, od osnovnih radnji vozilom do samostalne vožnje kroz grad i van naselja. Termine biraš sam i dogovaraš ih s instruktorom Daliborom na {TD}.</p>
 
-<h2>7. Praktični ispit i <em>vozačka u rukama</em> 🏁</h2>
+<h2>7. Praktični ispit i <em>vozačka u rukama</em> <svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></h2>
 <p>Vožnja pred ispitnom komisijom koju imenuju nadležni organi Brčko distrikta. Komisija procjenjuje da li si osposobljen za sigurno upravljanje vozilom. Nakon položenog ispita podnosiš zahtjev za izdavanje vozačke dozvole nadležnom organu.</p>
 
 <div class="note"><b>Teorija besplatna, obuka na rate</b>Teoretska nastava u Autoškoli DrivePro je besplatna, a ostatak obuke možeš platiti u do 5 rata. Pozovi za uslove i termin upisa u Brčkom.</div>
@@ -765,7 +765,7 @@ def upis():
 <h2>Nakon ispita: <em>prve dvije godine</em></h2>
 <p>Vozači koji su dobili dozvolu za A1, A, B ili C1 kategoriju prve dvije godine ne smiju voziti brže od 70 km/h na putu, 90 km/h na brzom putu i 120 km/h na autoputu, ne smiju vući priključno vozilo i ne smiju organizovano prevoziti djecu. Tako propisuje {ZAKON}.</p>
 {NOVA_PRAVILA}
-<p><a class="btn btn-y" href="/kontakt/">Dogovori upis →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Dogovori upis</a></p>'''
     howto = {"@type": "HowTo", "name": "Kako do vozačke dozvole u Brčkom", "inLanguage": "bs",
              "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate([
                  ('Pripremi dokumente', 'Važeća lična karta, prijava boravka i ljekarsko uvjerenje o zdravstvenoj sposobnosti za vozača.'),
@@ -778,7 +778,7 @@ def upis():
     return dict(path='/upis/', title='Kako do vozačke dozvole u Brčkom: upis i dokumenti | DrivePro',
                 desc='Vodič za upis u autoškolu u Brčkom: dokumenti, ljekarsko uvjerenje, besplatna teorija, prva pomoć, 35 časova vožnje, ispiti i plaćanje do 5 rata. DrivePro.',
                 crumbs=[('/', 'Početna'), ('/upis/', 'Upis')], ld=[howto],
-                hero=dict(chip='📋 Vodič za kandidate', h1='Kako do vozačke dozvole <span>u Brčkom</span>',
+                hero=dict(chip='Vodič za kandidate', h1='Kako do vozačke dozvole <span>u Brčkom</span>',
                           lead='Dokumenti, redoslijed ispita i savjeti. Sve što trebaš znati prije upisa, na jednom mjestu.', big='1·7'),
                 body=art(prose, side('/upis/')))
 
@@ -802,7 +802,7 @@ def galerija():
     return dict(path='/galerija/', title='Galerija: položili su! Kandidati Autoškole DrivePro Brčko',
                 desc='Fotografije kandidata Autoškole DrivePro iz Brčkog nakon položenog vozačkog ispita. Vozačka u ruke, osmijeh na licu.',
                 crumbs=[('/', 'Početna'), ('/galerija/', 'Galerija')], ld=ld, prio='0.6', images=[f'/img/galerija/{f}.webp' for f, a, c in GAL],
-                hero=dict(chip='📸 Naši kandidati', h1='Položili su! <span>Naši kandidati</span>',
+                hero=dict(chip='Naši kandidati', h1='Položili su! <span>Naši kandidati</span>',
                           lead='Vozačka u ruke, osmijeh na licu. Pogledaj kandidate koji su vozačku dozvolu stekli u Autoškoli DrivePro.', big='✓'),
                 body=body, **extra)
 
@@ -849,7 +849,7 @@ def pitanja():
     return dict(path='/pitanja/', title='Česta pitanja o autoškoli: upis, cijena, rate i ispit | DrivePro',
                 desc='Odgovori na najčešća pitanja kandidata: upis, dokumenti, godine po kategorijama, besplatna teorija, rate, časovi vožnje, prva pomoć i ispit u Brčkom.',
                 crumbs=[('/', 'Početna'), ('/pitanja/', 'Česta pitanja')], faq=flat,
-                hero=dict(chip='❓ Pitanja i odgovori', h1='Česta pitanja o <span>autoškoli u Brčkom</span>',
+                hero=dict(chip='Pitanja i odgovori', h1='Česta pitanja o <span>autoškoli u Brčkom</span>',
                           lead='Sve što kandidati najčešće pitaju prije upisa, na jednom mjestu. Ako odgovor nije ovdje, nazovi nas.', big='?'),
                 body=body)
 
@@ -859,11 +859,11 @@ def kontakt():
     body = f'''<section class="sec"><div class="wrap">
 <div class="ct rvl" style="margin-top:0">
   <div class="card tilt"><i class="gl"></i>
-    <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>{ADR}, 76100 Brčko</b></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Dalibor: upis, informacije i časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Vladana: informacije i teorijska nastava</small><a href="tel:+38765858411"><b>065 858 411</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">💬</div><div><small>SMS poruka</small><a href="sms:+38765803456"><b>Pošalji poruku Daliboru</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📸</div><div><small>Instagram</small><a href="{IG}" target="_blank" rel="noopener"><b>@driveproautoskola</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Adresa</small><b>{ADR}, 76100 Brčko</b></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Dalibor: upis, informacije i časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Vladana: informacije i teorijska nastava</small><a href="tel:+38765858411"><b>065 858 411</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><small>SMS poruka</small><a href="sms:+38765803456"><b>Pošalji poruku Daliboru</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></div><div><small>Instagram</small><a href="{IG}" target="_blank" rel="noopener"><b>@driveproautoskola</b></a></div></div>
   </div>
   <div class="map">
     <iframe title="Mapa: Autoškola DrivePro, {ADR}, Brčko" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="{MAPS_EMBED}"></iframe>
@@ -883,9 +883,9 @@ def kontakt():
     return dict(path='/kontakt/', title='Kontakt | Autoškola DrivePro, Hasana Bećirevića 3, Brčko, 065 803 456',
                 desc='Kontakt Autoškole DrivePro: Hasana Bećirevića 3, 76100 Brčko. Upis, informacije i časovi vožnje: Dalibor, 065 803 456. Vladana: 065 858 411.',
                 crumbs=[('/', 'Početna'), ('/kontakt/', 'Kontakt')], page_type='ContactPage', prio='0.9',
-                hero=dict(chip='📞 Javi nam se', h1='Autoškola DrivePro: <span>kontakt i lokacija</span>',
+                hero=dict(chip='Javi nam se', h1='Autoškola DrivePro: <span>kontakt i lokacija</span>',
                           lead=f'Pozovi, pošalji poruku ili svrati u ulicu {ADR}. Rado odgovaramo na sva pitanja o obuci, ratama i kategorijama.', big='065',
-                          cta='<a href="tel:+38765803456" class="btn btn-y">📞 Dalibor 065 803 456</a><a href="tel:+38765858411" class="btn btn-g">📞 Vladana 065 858 411</a>'),
+                          cta='<a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a><a href="tel:+38765858411" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Vladana 065 858 411</a>'),
                 body=body)
 
 
@@ -902,19 +902,19 @@ def novosti():
     return dict(path='/novosti/', title='Novosti i obavještenja | Autoškola DrivePro Brčko',
                 desc='Najnovije objave Autoškole DrivePro iz Brčkog: upis novih grupa, termini, obavještenja i čestitke kandidatima koji su položili vozački ispit.',
                 crumbs=[('/', 'Početna'), ('/novosti/', 'Novosti')], freq='daily', prio='0.7', page_type='CollectionPage',
-                hero=dict(chip='📣 Novosti i obavještenja', h1='Novosti iz <span>Autoškole DrivePro</span>',
+                hero=dict(chip='Novosti i obavještenja', h1='Novosti iz <span>Autoškole DrivePro</span>',
                           lead='Obavještenja o upisu, terminima i ispitima te čestitke kandidatima, na jednom mjestu.', big='Novo',
-                          cta=f'<a href="tel:+38765803456" class="btn btn-y">📞 065 803 456</a><a href="{IG}" target="_blank" rel="noopener" class="btn btn-g">📸 Instagram</a>'),
+                          cta=f'<a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a><a href="{IG}" target="_blank" rel="noopener" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg> Instagram</a>'),
                 body=body, scripts=['/assets/postavke.js', '/podaci/objave.js', '/assets/podaci.js'])
 
 
 def p404():
     return dict(path='/404.html', title='Stranica nije pronađena | Autoškola DrivePro Brčko', desc='Tražena stranica ne postoji.',
                 crumbs=[('/', 'Početna'), ('/404.html', 'Stranica nije pronađena')], robots='noindex,follow', sitemap=False,
-                hero=dict(chip='🚧 Skretanje', h1='Ups, pogrešno <span>skretanje</span>',
+                hero=dict(chip='Skretanje', h1='Ups, pogrešno <span>skretanje</span>',
                           lead='Ova stranica ne postoji ili je premještena. Vrati se na početnu ili odaberi neku od stranica ispod.', big='404',
                           cta='<a href="/" class="btn btn-y">← Početna</a><a href="/kontakt/" class="btn btn-g">Kontakt</a>'),
-                body=related('Možda tražiš <em>ovo</em>', [('/b-kategorija/', 'B', 'B kategorija', 'Najtraženija obuka.'), ('/upis/', '📝', 'Upis', 'Kako do vozačke dozvole.'), ('/kontakt/', '📞', 'Kontakt', 'Pozovi i dogovori upis.')], alt=False))
+                body=related('Možda tražiš <em>ovo</em>', [('/b-kategorija/', 'B', 'B kategorija', 'Najtraženija obuka.'), ('/upis/', '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>', 'Upis', 'Kako do vozačke dozvole.'), ('/kontakt/', '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>', 'Kontakt', 'Pozovi i dogovori upis.')], alt=False))
 
 
 def pages():

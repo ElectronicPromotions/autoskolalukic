@@ -1033,3 +1033,11 @@ main .btn,.fin .btn{white-space:normal!important}
   .btn{box-shadow:none!important}
 }
 @media(max-width:600px){:root{--calm-line:#E3E8F4;--calm-alt:#F7F9FE;--calm-acc:#1D4ED8}}
+/* ===== Ozbiljniji izgled: bez emojija, bez sjaja i naginjanja kartica, mirni naglasci u naslovima ===== */
+.ic{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:none}
+.ico .ic{width:22px;height:22px;vertical-align:middle}
+.gl{display:none!important}
+.tilt{transform:none!important}
+h2.t em{background:none!important;color:var(--dp-a)!important;padding:0!important}
+.faqa h2 em{background:none!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.srch::before{content:""!important;width:18px;height:18px;background:currentColor;opacity:.6;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") center/contain no-repeat}

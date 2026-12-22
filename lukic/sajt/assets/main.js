@@ -28,7 +28,7 @@
   var mq=$('#mq');
   if(mq){
     var items=['25 godina iskustva','Sve kategorije: A B C1 C CE D','Strpljivi instruktori','Moderna učionica','Plaćanje na rate'],h='';
-    items.forEach(function(t){h+='<span>★ '+t+'</span>'});
+    items.forEach(function(t){h+='<span>'+t+'</span>'});
     mq.innerHTML=h;
     var mqs=$$('#mq span'),mi=0;mqs[0].classList.add('on');
     var mqT=setInterval(function(){if(d.hidden)return;mqs[mi].classList.remove('on');mi=(mi+1)%mqs.length;mqs[mi].classList.add('on')},2400);setTimeout(function(){clearInterval(mqT)},5000);

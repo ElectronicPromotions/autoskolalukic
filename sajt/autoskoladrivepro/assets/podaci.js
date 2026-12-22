@@ -91,7 +91,7 @@
       if(data&&data.primjer)$('#pv-banner').hidden=false;
       if(data&&data.napomena){$('#pv-note').textContent=data.napomena;$('#pv-note').hidden=false}
       var obv=(data&&data.obavjestenja||[]).filter(Boolean);
-      if(obv.length){$('#pv-obv').innerHTML=obv.map(function(o){return '<p>📢 '+esc(o)+'</p>'}).join('');$('#pv-obv').hidden=false}
+      if(obv.length){$('#pv-obv').innerHTML=obv.map(function(o){return '<p><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg> '+esc(o)+'</p>'}).join('');$('#pv-obv').hidden=false}
       var up=data&&pd(data.azurirano);
       function btns(list,cur,all,lbl){return ['SVE'].concat(list).map(function(c){return '<button type="button" data-c="'+esc(c)+'" aria-pressed="'+(c==cur)+'">'+(c=='SVE'?all:lbl(c))+'</button>'}).join('')}
       fl.innerHTML=cats.length>1?btns(cats,cat,'Sve kategorije',function(c){return esc(c)+' kategorija'}):'';
@@ -103,16 +103,16 @@
           if(cat!='SVE'&&g.cats.indexOf(cat)<0)return false;
           if(sk!='SVE'&&g.skola!=sk)return false;
           return true});
-        meta.innerHTML='<span>'+(groups.length?('Prikazano grupa: <b>'+shown.length+'</b> od '+groups.length):'')+(up?' · Ažurirano '+dLong(up):'')+'</span><button type="button" onclick="window.print()">🖨️ Odštampaj raspored</button>';
+        meta.innerHTML='<span>'+(groups.length?('Prikazano grupa: <b>'+shown.length+'</b> od '+groups.length):'')+(up?' · Ažurirano '+dLong(up):'')+'</span><button type="button" onclick="window.print()"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> Odštampaj raspored</button>';
         if(!groups.length){out.innerHTML='<div class="empty"><b>Raspored uskoro</b>Nove grupe se formiraju nakon upisa. Za termine nazovi 065 803 456.</div>';return}
         if(!shown.length){out.innerHTML='<div class="empty"><b>Nema grupa za izabrani filter</b>Izaberi drugu kategoriju ili nazovi 065 803 456.</div>';return}
         out.innerHTML=shown.map(function(g){
           var st=g.done?'Završeno':g.nx?(g.nx.today?'Danas':'Sljedeće: '+DANI_K[g.nx.d.getDay()]+', '+g.nx.d.getDate()+'. '+MJ[g.nx.d.getMonth()])+(g.nx.vrijeme?' u '+esc(startTime(g.nx.vrijeme)):''):'Termini uskoro';
           return '<article class="gc" id="grupa-'+(g.i+1)+'">'
             +'<div class="gh"><h2>'+(g.kat?'<span class="bdg">'+esc(g.kat)+'</span>':'')+esc(g.naziv)+'</h2><div class="gi2">'
-            +(g.skola?'<span>🏫 '+esc(g.skola)+'</span>':'')+'<span>📅 '+st+'</span>'+(g.start?'<span>▶ Početak '+dLong(g.start)+'</span>':'')+(g.predavac?'<span>🎓 '+esc(g.predavac)+'</span>':'')+(g.mjesto?'<span>📍 '+esc(g.mjesto)+'</span>':'')+'</div></div>'
+            +(g.skola?'<span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg> '+esc(g.skola)+'</span>':'')+'<span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> '+st+'</span>'+(g.start?'<span>▶ Početak '+dLong(g.start)+'</span>':'')+(g.predavac?'<span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> '+esc(g.predavac)+'</span>':'')+(g.mjesto?'<span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> '+esc(g.mjesto)+'</span>':'')+'</div></div>'
             +'<div class="gb"><div><h3>Termini predavanja ('+g.ts.length+')</h3>'+(g.ts.length?'<ol class="tl">'+g.ts.map(tsRow).join('')+'</ol>':'<p class="mut">Termini će biti objavljeni uskoro.</p>')
-            +(g.napomena?'<p class="gnote">ℹ️ '+esc(g.napomena)+'</p>':'')+'</div></div></article>';
+            +(g.napomena?'<p class="gnote">ℹ '+esc(g.napomena)+'</p>':'')+'</div></div></article>';
         }).join('');
       }
       render();
@@ -139,11 +139,11 @@
     return '<article class="post">'+(o.slika?'<div class="ph2"><img src="'+esc(o.slika)+'" alt="'+esc(o.naslov||'Objava Autoškole DrivePro')+'" loading="lazy" decoding="async"></div>':'')
       +'<div class="pb"><div class="who"><span class="av y">DP</span><div><b>'+esc(autor||'Autoškola DrivePro')+'</b>'+(d?'<time datetime="'+esc(o.datum)+'">'+dLong(d)+'</time>':'')+'</div></div>'
       +(o.naslov?'<'+h+'>'+esc(o.naslov)+'</'+h+'>':'')+(o.tekst?'<div class="tx'+(clamp?' cl':'')+'">'+linkify(o.tekst)+'</div>':'')
-      +'<div class="act">'+(o.tekst&&o.tekst.length>320&&clamp?'<button type="button" class="rm">Prikaži više ↓</button>':'')+(o.link?'<a class="fb" href="'+esc(o.link)+'" target="_blank" rel="noopener">'+(/instagram\.com/i.test(o.link)?'📸 &nbsp;Pogledaj na Instagramu':'f &nbsp;Pogledaj na Facebooku')+'</a>':'')+'</div></div></article>';
+      +'<div class="act">'+(o.tekst&&o.tekst.length>320&&clamp?'<button type="button" class="rm">Prikaži više ↓</button>':'')+(o.link?'<a class="fb" href="'+esc(o.link)+'" target="_blank" rel="noopener">'+(/instagram\.com/i.test(o.link)?'<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg> &nbsp;Pogledaj na Instagramu':'f &nbsp;Pogledaj na Facebooku')+'</a>':'')+'</div></div></article>';
   }
   function sortPosts(a){return (a||[]).slice().sort(function(x,y){var a1=pd(x.datum),b1=pd(y.datum);return (b1||0)-(a1||0)})}
 
-  function fbCard(){return '<div class="fbx fbcard"><div class="fbh">f &nbsp;Autoškola DrivePro na Facebooku</div><div class="fbc"><p>Obavještenja o upisu, terminima i ispitima pratite na našoj Facebook stranici i na Instagramu.</p><div class="fbb"><a class="btn btn-y" href="'+P.facebookStranica+'" target="_blank" rel="noopener">Otvori Facebook stranicu →</a><a class="btn btn-g" href="https://www.instagram.com/driveproautoskola" target="_blank" rel="noopener">📸 Instagram</a></div></div></div>'}
+  function fbCard(){return '<div class="fbx fbcard"><div class="fbh">f &nbsp;Autoškola DrivePro na Facebooku</div><div class="fbc"><p>Obavještenja o upisu, terminima i ispitima pratite na našoj Facebook stranici i na Instagramu.</p><div class="fbb"><a class="btn btn-y" href="'+P.facebookStranica+'" target="_blank" rel="noopener">Otvori Facebook stranicu</a><a class="btn btn-g" href="https://www.instagram.com/driveproautoskola" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg> Instagram</a></div></div></div>'}
   var FBOK=P.facebookPrikaz!==false;
   var na=$('#nw-app');
   if(na){

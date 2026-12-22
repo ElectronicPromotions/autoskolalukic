@@ -28,7 +28,7 @@
   var mq=$('#mq');
   if(mq){
     var items=['Besplatna teoretska nastava','Sve kategorije: A B C1 C CE D','Plaćanje do 5 rata','Termine vožnje biraš sam','Radionice protiv straha od vožnje'],h='';
-    items.forEach(function(t){h+='<span><i aria-hidden="true">★</i> '+t+'</span>'});
+    items.forEach(function(t){h+='<span>'+t+'</span>'});
     mq.innerHTML=h;
     var mqs=$$('#mq span'),mi=0;mqs[0].classList.add('on');
     var mqT=setInterval(function(){if(d.hidden)return;mqs[mi].classList.remove('on');mi=(mi+1)%mqs.length;mqs[mi].classList.add('on')},2400);setTimeout(function(){clearInterval(mqT)},5000);

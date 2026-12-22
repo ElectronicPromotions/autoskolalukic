@@ -67,7 +67,7 @@ def header(path):
       <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">O nama</button><div class="ddm">{dd1}</div></div>
       <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">Kategorije</button><div class="ddm">{dd2}</div></div>
       {main}
-      <a href="tel:+38765803456" class="hdtel">📞 065 803 456</a>
+      <a href="tel:+38765803456" class="hdtel"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a>
       <a href="/kontakt/" class="btn btn-y">Upiši se</a>
     </nav>
     <button type="button" id="mb" aria-label="Meni" aria-expanded="false" aria-controls="mm">☰</button>
@@ -85,17 +85,17 @@ def footer():
     <div class="fb">
       <a href="/" class="logo flogo dpl" aria-label="Autoškola DrivePro, početna stranica">{LOGO}</a>
       <p>Autoškola u Brčkom za kategorije A, B, C1, C, CE i D. Besplatna teoretska nastava, plaćanje do 5 rata i termini vožnje po tvom izboru.</p>
-      <a class="ig" href="https://www.instagram.com/driveproautoskola" target="_blank" rel="noopener">📸 @driveproautoskola</a>
+      <a class="ig" href="https://www.instagram.com/driveproautoskola" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg> @driveproautoskola</a>
     </div>
     <div><h2 class="fh">Obuka</h2>{k}<a href="/kategorije/">Sve kategorije</a></div>
     <div><h2 class="fh">Stranica</h2>{s}</div>
     <div>
       <h2 class="fh">Kontakt</h2>
-      <span>📍 Hasana Bećirevića 3, 76100 Brčko</span>
-      <a href="tel:+38765803456">📞 Dalibor: 065 803 456</a>
-      <a href="tel:+38765858411">📞 Vladana: 065 858 411</a>
-      <a href="{S.MAPS}" target="_blank" rel="noopener">🧭 Navigacija</a>
-      <a href="/kontakt/">✉️ Sve kontakt informacije</a>
+      <span><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Hasana Bećirevića 3, 76100 Brčko</span>
+      <a href="tel:+38765803456"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor: 065 803 456</a>
+      <a href="tel:+38765858411"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Vladana: 065 858 411</a>
+      <a href="{S.MAPS}" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></svg> Navigacija</a>
+      <a href="/kontakt/"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> Sve kontakt informacije</a>
     </div>
   </div>
   <div class="fbar"><div class="wrap">
@@ -176,7 +176,7 @@ def render(pg):
     hero = pg.get('hero_html')
     if hero is None:
         h = pg['hero']
-        btns = h.get('cta', '<a href="/kontakt/" class="btn btn-y">Dogovori upis →</a><a href="tel:+38765803456" class="btn btn-g">📞 065 803 456</a>')
+        btns = h.get('cta', '<a href="/kontakt/" class="btn btn-y">Dogovori upis</a><a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a>')
         hero = f'''<section class="phero">
   <div class="orb o1"></div>
   {('<div class="big" aria-hidden="true">'+h['big']+'</div>') if h.get('big') else ''}

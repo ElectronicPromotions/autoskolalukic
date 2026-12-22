@@ -31,8 +31,8 @@ def side(path, title='Kategorije', links=None):
     ls = ''.join(f'<a href="{p}"{ac if p == path else ""}>{n}</a>' for p, n in links)
     return f'''<aside class="side">
   <div class="scard"><h3>Upis i informacije</h3><p>Tina Ujevića 8, Brčko. Pozovi i dogovori termin upisa, cijenu i rate.</p>
-    <a href="tel:+38765537043" class="btn btn-y">📞 Violeta 065 537 043</a>
-    <a href="tel:+38765803456" class="btn btn-g">📞 Dalibor 065 803 456</a></div>
+    <a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Violeta 065 537 043</a>
+    <a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a></div>
   <nav class="sl" aria-label="{title}"><h3>{title}</h3>{ls}</nav>
   <nav class="sl" aria-label="Korisno"><h3>Korisno</h3><a href="/upis/">Kako do vozačke dozvole</a><a href="/pitanja/">Česta pitanja</a></nav>
 </aside>'''
@@ -53,7 +53,7 @@ def faq_block(qa, title='Česta pitanja', alt=False):
     for i, (q, a) in enumerate(qa):
         out.append(f'<details class="fq"{" open" if i == 0 else ""}><summary><span class="fn">{i+1:02d}</span><span>{q}</span></summary><p>{a}</p></details>')
     return f'''<section class="sec{" alt" if alt else ""}"><div class="wrap faqw">
-<aside class="faqa rvl"><div class="qm" aria-hidden="true">?</div><h2>{title}</h2><p>Ako nešto nije jasno, nazovi nas. Odgovaramo na sva pitanja prije upisa.</p><a href="tel:+38765537043" class="btn btn-y">📞 065 537 043</a></aside>
+<aside class="faqa rvl"><div class="qm" aria-hidden="true">?</div><h2>{title}</h2><p>Ako nešto nije jasno, nazovi nas. Odgovaramo na sva pitanja prije upisa.</p><a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a></aside>
 <div class="faq rvl">{"".join(out)}</div></div></section>'''
 
 
@@ -138,12 +138,12 @@ def home():
   <div class="orb o1"></div><div class="orb o2"></div>
   <div class="wrap hg">
     <div>
-      <span class="chip">🚦 Vozi sigurno</span>
+      <span class="chip">Vozi sigurno</span>
       <h1>Autoškola Lukić u Brčkom<br><span>25 godina sa vama.</span></h1>
       <p class="l">Vozačka dozvola A, B, C1, C, CE i D kategorije u Brčkom. Iskusni instruktori, strpljiv pristup i obuka koja te priprema za stvarni saobraćaj, a ne samo za ispit.</p>
       <div class="cta">
-        <a href="/kontakt/" class="btn btn-y">Zakaži obuku →</a>
-        <a href="tel:+38765537043" class="btn btn-g">📞 065 537 043</a>
+        <a href="/kontakt/" class="btn btn-y">Zakaži obuku</a>
+        <a href="tel:+38765537043" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a>
       </div>
     </div>
     <div class="stage" id="stage">
@@ -151,7 +151,7 @@ def home():
       <div class="chips">
         <div class="fs"><b>25</b><span>godina iskustva</span></div>
         <div class="fs fs2"><b>Dr</b><span>predavač teorije</span></div>
-        <div class="fs fs3"><b>0</b><span>pritiska na vožnji</span></div>
+        <div class="fs fs3"><b>6</b><span>kategorija</span></div>
       </div>
       <div class="car" id="car" role="img" aria-label="Školski automobil Autoškole Lukić Brčko, tel. 065 537 043"><svg class="carsvg" viewBox="0 14 600 242" aria-hidden="true"><use href="#carsym" x="0" y="0" width="600" height="260"/></svg><i class="whl" style="left:16.833%;top:65.702%;width:10.333%;height:25.620%"><svg viewBox="-27 -27 54 54" aria-hidden="true"><circle r="27" fill="url(#cr)"/><circle r="24" fill="#3d4450"/><g stroke="#e3e7ec" stroke-width="3.6" stroke-linecap="round"><path d="M0 -24V-7" transform="rotate(-9)"/><path d="M0 -24V-7" transform="rotate(9)"/><path d="M0 -24V-7" transform="rotate(63)"/><path d="M0 -24V-7" transform="rotate(81)"/><path d="M0 -24V-7" transform="rotate(135)"/><path d="M0 -24V-7" transform="rotate(153)"/><path d="M0 -24V-7" transform="rotate(207)"/><path d="M0 -24V-7" transform="rotate(225)"/><path d="M0 -24V-7" transform="rotate(279)"/><path d="M0 -24V-7" transform="rotate(297)"/></g><circle r="27" fill="none" stroke="#c4cad3" stroke-width="2.5"/><circle r="7.5" fill="#d9dee5"/><circle r="3.2" fill="#5b6472"/></svg></i><i class="whl" style="left:71.167%;top:65.702%;width:10.333%;height:25.620%"><svg viewBox="-27 -27 54 54" aria-hidden="true"><circle r="27" fill="url(#cr)"/><circle r="24" fill="#3d4450"/><g stroke="#e3e7ec" stroke-width="3.6" stroke-linecap="round"><path d="M0 -24V-7" transform="rotate(-9)"/><path d="M0 -24V-7" transform="rotate(9)"/><path d="M0 -24V-7" transform="rotate(63)"/><path d="M0 -24V-7" transform="rotate(81)"/><path d="M0 -24V-7" transform="rotate(135)"/><path d="M0 -24V-7" transform="rotate(153)"/><path d="M0 -24V-7" transform="rotate(207)"/><path d="M0 -24V-7" transform="rotate(225)"/><path d="M0 -24V-7" transform="rotate(279)"/><path d="M0 -24V-7" transform="rotate(297)"/></g><circle r="27" fill="none" stroke="#c4cad3" stroke-width="2.5"/><circle r="7.5" fill="#d9dee5"/><circle r="3.2" fill="#5b6472"/></svg></i></div>
     </div>
@@ -170,17 +170,17 @@ def home():
       <li><b>Tina Ujevića 8</b><span>Brčko, 065 537 043</span></li>
     </ul>
     <div class="g4 rvl">
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🤝</div><h3>Podrška umjesto pritiska</h3><p>Učiš strpljivo, bez stresa i u opuštenoj atmosferi. Svaka greška dobije objašnjenje, a ne ukor.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🎓</div><h3>Stručni kadar</h3><p>Predavanja vodi Doc. dr Violeta Lukić Vujadinović, doktor nauka iz oblasti saobraćaja, licencirani predavač teoretske nastave i NLP Master.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🏆</div><h3>25 godina tradicije</h3><p>Već četvrt vijeka osposobljavamo vozače u Brčkom i tačno znamo šta je potrebno za siguran početak.</p></div>
-      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true">🚗</div><h3>Realna vožnja</h3><p>Pripremamo te za stvarni saobraćaj, a ne samo za poligon, da voziš sigurno i kad dobiješ dozvolu.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Podrška umjesto pritiska</h3><p>Učiš strpljivo, bez stresa i u opuštenoj atmosferi. Svaka greška dobije objašnjenje, a ne ukor.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h3>Stručni kadar</h3><p>Predavanja vodi Doc. dr Violeta Lukić Vujadinović, doktor nauka iz oblasti saobraćaja, licencirani predavač teoretske nastave i NLP Master.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></div><h3>25 godina tradicije</h3><p>Već četvrt vijeka osposobljavamo vozače u Brčkom i tačno znamo šta je potrebno za siguran početak.</p></div>
+      <div class="card tilt"><i class="gl"></i><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></div><h3>Realna vožnja</h3><p>Pripremamo te za stvarni saobraćaj, a ne samo za poligon, da voziš sigurno i kad dobiješ dozvolu.</p></div>
     </div>
     <p class="ctr"><a class="more-link" href="/o-nama/">Više o Autoškoli Lukić →</a></p>
     <div class="quick rvl">
       <div><h3>Brzi upis, javi nam se danas</h3><p>Tina Ujevića 8, Brčko. Pozovi i dogovori termin upisa, cijenu i rate.</p></div>
-      <a href="tel:+38765537043" class="btn btn-y">📞 Violeta</a>
-      <a href="tel:+38765803456" class="btn btn-y">📞 Dalibor</a>
-      <a target="_blank" rel="noopener" href="{MAPS}" class="btn btn-g">🧭 Navigacija</a>
+      <a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Violeta</a>
+      <a href="tel:+38765803456" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor</a>
+      <a target="_blank" rel="noopener" href="{MAPS}" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2z"/></svg> Navigacija</a>
     </div>
   </div>
 </section>
@@ -194,7 +194,7 @@ def home():
       <div class="card step tilt"><i class="gl"></i><h3>Teorija</h3><p>Moderna učionica i jasna objašnjenja.</p></div>
       <div class="card step tilt"><i class="gl"></i><h3>Vožnja</h3><p>Časovi sa strpljivim instruktorom.</p></div>
       <div class="card step tilt"><i class="gl"></i><h3>Ispit</h3><p>Podrška sve do polaganja.</p></div>
-      <div class="card step tilt"><i class="gl"></i><h3>Dozvola 🎉</h3><p>Položen ispit i vozačka u rukama. Spreman si za samostalnu i sigurnu vožnju.</p></div>
+      <div class="card step tilt"><i class="gl"></i><h3>Dozvola</h3><p>Položen ispit i vozačka u rukama. Spreman si za samostalnu i sigurnu vožnju.</p></div>
     </div>
     <p class="ctr"><a class="more-link" href="/upis/">Detaljan vodič: dokumenti, ispiti i rokovi →</a></p>
   </div>
@@ -256,10 +256,10 @@ def home():
     <h2 class="t rvl">Autoškola Lukić: <em>kontakt i lokacija</em></h2>
     <div class="ct rvl">
       <div class="card tilt"><i class="gl"></i>
-        <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>Tina Ujevića 8, 76100 Brčko</b></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Violeta, upis i informacije</small><a href="tel:+38765537043"><b>065 537 043</b></a></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Dalibor, časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
-        <div class="row"><div class="ico" aria-hidden="true">📸</div><div><small>Instagram</small><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener"><b>@autoskolalukic</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Adresa</small><b>Tina Ujevića 8, 76100 Brčko</b></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Violeta, upis i informacije</small><a href="tel:+38765537043"><b>065 537 043</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Dalibor, časovi vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
+        <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></div><div><small>Instagram</small><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener"><b>@autoskolalukic</b></a></div></div>
       </div>
       <div class="map">
         <iframe title="Mapa: Autoškola Lukić, Tina Ujevića 8, Brčko" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tina+Ujevi%C4%87a+8+Br%C4%8Dko+76100&amp;output=embed"></iframe>
@@ -270,7 +270,7 @@ def home():
 </section>
 
 <section class="rate-band" aria-label="Plaćanje na rate">
-  <div class="wrap"><p><b>💳 Moguće plaćanje na rate.</b> Uslove dogovaramo pri upisu.</p><a href="tel:+38765537043" class="btn btn-y">📞 065 537 043</a></div>
+  <div class="wrap"><p><b><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg> Moguće plaćanje na rate.</b> Uslove dogovaramo pri upisu.</p><a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a></div>
 </section>'''
     return dict(path='/', home=True, prio='1.0', freq='weekly',
                 title='Autoškola Brčko | Lukić, vozačka dozvola B kategorije i plaćanje na rate',
@@ -348,7 +348,7 @@ def b_kat():
 <li>Prije ispita se naspavaj i dođi ranije. Mirna glava je pola položenog ispita.</li>
 </ul>
 {MLADI}
-<p><a class="btn btn-y" href="/kontakt/">Upiši B kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši B kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu upisati B kategoriju?', 'Vozačku dozvolu B kategorije možeš dobiti sa navršenih 18 godina, kako propisuje Zakon o osnovama bezbjednosti saobraćaja na putevima u BiH. Za tačne uslove upisa nazovi 065 537 043.'),
         ('Mogu li platiti obuku za B kategoriju na rate?', 'Možeš. Pored gotovinskog plaćanja nudimo i plaćanje na rate, a uslove dogovaramo pri upisu. Više na stranici .'),
@@ -359,7 +359,7 @@ def b_kat():
     return kat_page('/b-kategorija/', 'B', 'Vozačka dozvola B kategorije u Brčkom | Autoškola Lukić',
                     'Obuka za B kategoriju u Brčkom: uslovi (18 godina), dokumenti, teorija kod doktora saobraćaja, časovi vožnje i plaćanje na rate. Autoškola Lukić, 065 537 043.',
                     'B kategorija <span>u Brčkom</span>', 'Vozačka dozvola za automobil, od upisa do položenog ispita, uz strpljive instruktore, predavača sa doktoratom iz saobraćaja i mogućnost plaćanja na rate.',
-                    '🚗 Najtraženija kategorija',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg> Najtraženija kategorija',
                     [('18', 'godina, minimalna starost'), ('3.500 kg', 'najveća dozvoljena masa vozila'), ('Rate', 'plaćanje u dogovoru'), ('25 god.', 'iskustva u Brčkom')],
                     prose, faq, 'Obuka za B kategoriju u Brčkom', 'Teorijska nastava, prva pomoć, časovi vožnje i priprema za vozački ispit B kategorije u Autoškoli Lukić, Brčko.')
 
@@ -395,7 +395,7 @@ def a_kat():
 <li>Već imaš B kategoriju? Teoriju i termine prilagođavamo tvom predznanju, pitaj nas.</li>
 </ul>
 {MLADI}
-<p><a class="btn btn-y" href="/kontakt/">Upiši A kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši A kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu upisati obuku za motocikl?', 'Za kategoriju A zakon u BiH propisuje najmanje 18 godina, a za potkategoriju A1, lake motocikle, najmanje 16 godina.'),
         ('Moram li imati svoju opremu?', 'Kaciga je obavezna, a preporučujemo i rukavice, jaknu, duge pantalone i obuću koja štiti zglob. Detalje dogovaramo pri upisu.'),
@@ -404,7 +404,7 @@ def a_kat():
     return kat_page('/a-kategorija/', 'A', 'A kategorija Brčko, obuka za motocikl | Autoškola Lukić',
                     'Vozačka dozvola za motocikl (A kategorija) u Brčkom: uslovi od 18 godina, poligon, vožnja u saobraćaju, oprema i plaćanje na rate. Autoškola Lukić.',
                     'A kategorija, <span>motocikli</span>', 'Obuka za motocikl u Brčkom: poligon, vožnja u saobraćaju i teorija kod doktora nauka iz saobraćaja. Sigurno, strpljivo i bez pritiska.',
-                    '🏍️ Motocikli',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l2.5 11.5M5.5 17.5 9 11h7l-3.5 6.5"/></svg> Motocikli',
                     [('18', 'godina za kategoriju A'), ('16', 'godina za potkategoriju A1'), ('Poligon', 'i vožnja u saobraćaju'), ('Rate', 'plaćanje u dogovoru')],
                     prose, faq, 'Obuka za A kategoriju (motocikl) u Brčkom', 'Teorija, poligon i vožnja u saobraćaju za vozačku dozvolu A kategorije u Autoškoli Lukić, Brčko.')
 
@@ -448,7 +448,7 @@ def c_kat():
 <li>Teorija kod predavača sa doktoratom iz oblasti saobraćaja.</li>
 <li>Mogućnost plaćanja na rate, što je posebno važno kod obimnije obuke.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši C1 ili C kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši C1 ili C kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu voziti kamion?', 'Prema zakonu u BiH, potkategoriju C1 možeš dobiti sa 18, a kategoriju C sa 21 godinom.'),
         ('Treba li mi B kategorija prije C?', 'Većina kandidata C kategoriju upisuje nakon B kategorije. Tačne uslove za tvoj slučaj provjeravamo pri upisu, nazovi 065 537 043.'),
@@ -457,7 +457,7 @@ def c_kat():
     return kat_page('/c-kategorija/', 'C', 'C1 i C kategorija Brčko, vozačka za kamion | Autoškola Lukić',
                     'Obuka za C1 i C kategoriju (kamion) u Brčkom: C1 od 18, C od 21 godine. Teorija, poligon, vožnja u saobraćaju i plaćanje na rate. Autoškola Lukić.',
                     'C1 i C kategorija, <span>teretna vozila</span>', 'Vozačka dozvola za kamion u Brčkom: teorija s naglaskom na teretna vozila, poligon i vožnja u saobraćaju, uz mogućnost plaćanja na rate.',
-                    '🚚 Teretna vozila',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3"/><path d="M14 8h4l4 4v5h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg> Teretna vozila',
                     [('18', 'godina za C1'), ('21', 'godina za C'), ('3.500 kg+', 'teretna vozila'), ('Rate', 'plaćanje u dogovoru')],
                     prose, faq, 'Obuka za C1 i C kategoriju (kamion) u Brčkom', 'Teorija, poligon i vožnja za vozačku dozvolu C1 i C kategorije u Autoškoli Lukić, Brčko.')
 
@@ -491,7 +491,7 @@ def ce_kat():
 <li>Obuka prilagođena vozačima koji već rade. Termine vožnje dogovaraš s instruktorom Daliborom na {TD}.</li>
 <li>Plaćanje na rate.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši CE kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši CE kategoriju</a></p>'''
     faq = [
         ('Mogu li upisati CE ako još nemam C kategoriju?', 'Ne možeš. Prema zakonu u BiH, vozačku dozvolu za CE kategoriju mogu dobiti samo vozači koji već imaju C kategoriju. Možemo te voditi kroz C, pa onda CE.'),
         ('Koliko godina moram imati za CE?', 'Zakon propisuje najmanje 21 godinu za kategorije C i CE.'),
@@ -500,7 +500,7 @@ def ce_kat():
     return kat_page('/ce-kategorija/', 'CE', 'CE kategorija Brčko, kamion s prikolicom | Autoškola Lukić',
                     'Obuka za CE kategoriju u Brčkom: uslov je C kategorija i 21 godina. Spajanje prikolice, manevrisanje, ispit i plaćanje na rate. Autoškola Lukić.',
                     'CE kategorija, <span>kamion s prikolicom</span>', 'Za vozače koji već imaju C kategoriju: obuka za skup vozila u Brčkom, od spajanja prikolice do položenog ispita.',
-                    '🚛 Skup vozila',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3"/><path d="M14 8h4l4 4v5h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg> Skup vozila',
                     [('C', 'kategorija je preduslov'), ('21', 'godina minimalno'), ('Rate', 'plaćanje u dogovoru'), ('Uz posao', 'fleksibilni termini vožnje')],
                     prose, faq, 'Obuka za CE kategoriju (kamion s prikolicom) u Brčkom', 'Obuka za vozačku dozvolu CE kategorije, skup vozila, u Autoškoli Lukić, Brčko.')
 
@@ -535,7 +535,7 @@ def d_kat():
 <li>Teorija kod doktora nauka iz oblasti saobraćaja: razumijevanje, a ne bubanje.</li>
 <li>Plaćanje na rate.</li>
 </ul>
-<p><a class="btn btn-y" href="/kontakt/">Upiši D kategoriju →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Upiši D kategoriju</a></p>'''
     faq = [
         ('Sa koliko godina mogu voziti autobus?', 'Prema zakonu u BiH, kategoriju D možeš dobiti sa najmanje 24 godine, a potkategoriju D1 sa 21 godinom.'),
         ('Koju dozvolu moram imati prije D kategorije?', 'D kategoriju mogu dobiti vozači koji najmanje dvije godine imaju vozačku dozvolu kategorije B, C ili potkategorije D1.'),
@@ -544,7 +544,7 @@ def d_kat():
     return kat_page('/d-kategorija/', 'D', 'D kategorija Brčko, vozačka za autobus | Autoškola Lukić',
                     'Obuka za D kategoriju (autobus) u Brčkom: uslovi su 24 godine i dvije godine B, C ili D1. Teorija, vožnja, ispit i plaćanje na rate. Autoškola Lukić.',
                     'D kategorija, <span>autobusi</span>', 'Vozačka dozvola za autobus u Brčkom: obuka sa naglaskom na sigurnost putnika, od teorije do ispita, uz mogućnost plaćanja na rate.',
-                    '🚌 Prevoz putnika',
+                    '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 18v3M16 18v3"/></svg> Prevoz putnika',
                     [('24', 'godine za kategoriju D'), ('2 god.', 'prethodno B, C ili D1'), ('21', 'godina za D1'), ('Rate', 'plaćanje u dogovoru')],
                     prose, faq, 'Obuka za D kategoriju (autobus) u Brčkom', 'Obuka za vozačku dozvolu D kategorije u Autoškoli Lukić, Brčko.')
 
@@ -582,7 +582,7 @@ def kategorije():
     return dict(path='/kategorije/', title='Kategorije A, B, C1, C, CE i D u Brčkom | Autoškola Lukić',
                 desc='Sve kategorije vozačke dozvole u Autoškoli Lukić Brčko: A, B, C1, C, CE i D. Minimalna starost, uslovi i obuka za svaku kategoriju na jednom mjestu.',
                 crumbs=[('/', 'Početna'), ('/kategorije/', 'Kategorije')], prio='0.9', page_type='CollectionPage',
-                hero=dict(chip='🚦 A · B · C1 · C · CE · D', h1='Kategorije vozačke dozvole <span>u Brčkom</span>',
+                hero=dict(chip='A · B · C1 · C · CE · D', h1='Kategorije vozačke dozvole <span>u Brčkom</span>',
                           lead='Od motocikla do autobusa. U Autoškoli Lukić obučavamo kandidate za šest kategorija. Pogledaj uslove i odaberi svoju.', big='ABC'),
                 body=body)
 
@@ -641,11 +641,11 @@ def o_nama():
 
 <h2>Gdje smo</h2>
 <p>Nalazimo se u ulici <strong>Tina Ujevića 8, 76100 Brčko</strong>. Za upis i informacije zovi Violetu na {TV}, a za časove vožnje Dalibora na {TD}. Sve kontakt informacije i mapa su na stranici <a href="/kontakt/">Kontakt</a>.</p>
-<p><a class="btn btn-y" href="/kontakt/">Dogovori upis →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Dogovori upis</a></p>'''
     return dict(path='/o-nama/', title='O nama | Autoškola Lukić Brčko, 25 godina obuke vozača',
                 desc='Autoškola Lukić u Brčkom 25 godina osposobljava vozače. Strpljiv pristup, teorija kod doktora nauka iz saobraćaja, kategorije A, B, C1, C, CE i D.',
                 crumbs=[('/', 'Početna'), ('/o-nama/', 'O nama')], page_type='AboutPage',
-                hero=dict(chip='🏆 25 godina sa vama', h1='O Autoškoli Lukić: <span>25 godina sa vama</span>',
+                hero=dict(chip='25 godina sa vama', h1='O Autoškoli Lukić: <span>25 godina sa vama</span>',
                           lead='Četvrt vijeka iskustva, strpljivi instruktori i predavač sa doktoratom iz saobraćaja. Upoznaj autoškolu u kojoj su generacije Brčaka naučile da voze.', big='25'),
                 body=art(prose, side('/o-nama/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava'), ('/galerija/', 'Galerija'), ('/novosti/', 'Novosti')])))
 
@@ -654,8 +654,8 @@ def o_nama():
 def instruktori():
     body = '''<section class="sec"><div class="wrap">
 <div class="team rvl" style="margin-top:0">
-<div class="card tilt" id="violeta"><i class="gl"></i><div class="av y">VL</div><div><h2 style="font-weight:800;font-size:1.15rem">Doc. dr Violeta Lukić Vujadinović</h2><p class="mut" style="font-size:.9rem">Predavač teorijske nastave · upis i informacije</p><a class="ph" href="tel:+38765537043">📞 065 537 043</a></div></div>
-<div class="card tilt" id="dalibor"><i class="gl"></i><div class="av b">DV</div><div><h2 style="font-weight:800;font-size:1.15rem">Dalibor Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · instruktor vožnje</p><a class="ph" href="tel:+38765803456">📞 065 803 456</a></div></div>
+<div class="card tilt" id="violeta"><i class="gl"></i><div class="av y">VL</div><div><h2 style="font-weight:800;font-size:1.15rem">Doc. dr Violeta Lukić Vujadinović</h2><p class="mut" style="font-size:.9rem">Predavač teorijske nastave · upis i informacije</p><a class="ph" href="tel:+38765537043"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a></div></div>
+<div class="card tilt" id="dalibor"><i class="gl"></i><div class="av b">DV</div><div><h2 style="font-weight:800;font-size:1.15rem">Dalibor Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · instruktor vožnje</p><a class="ph" href="tel:+38765803456"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 803 456</a></div></div>
 <div class="card tilt" id="vladana"><i class="gl"></i><div class="av y">VV</div><div><h2 style="font-weight:800;font-size:1.15rem">Vladana Vujadinović</h2><p class="mut" style="font-size:.9rem">Dipl. inž. saobraćaja · predavač teorijske nastave i instruktor B kategorije</p></div></div>
 </div></div></section>''' + art(f'''
 <h2>Doc. dr Violeta <em>Lukić Vujadinović</em></h2>
@@ -681,7 +681,7 @@ def instruktori():
 
 <h2>Vladana <em>Vujadinović</em></h2>
 <p class="lead">Diplomirani inženjer saobraćaja, predavač teorijske nastave i instruktor B kategorije.</p>
-<p><a class="btn btn-y" href="/kontakt/">Upiši se kod nas →</a></p>''', side('/instruktori/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava')]), alt=True)
+<p><a class="btn btn-y" href="/kontakt/">Upiši se kod nas</a></p>''', side('/instruktori/', 'Autoškola', [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava')]), alt=True)
     ld = [{"@type": "Person", "@id": DOMAIN + "/instruktori/#violeta", "name": "Violeta Lukić Vujadinović", "honorificPrefix": "Doc. dr",
            "jobTitle": "Predavač teoretske nastave", "telephone": "+387 65 537 043", "worksFor": ORG, "knowsAbout": ["Bezbjednost saobraćaja", "Saobraćajni propisi", "Obuka vozača"], "url": DOMAIN + "/instruktori/#violeta"},
           {"@type": "Person", "@id": DOMAIN + "/instruktori/#dalibor", "name": "Dalibor Vujadinović", "jobTitle": "Instruktor vožnje, dipl. inž. saobraćaja", "telephone": "+387 65 803 456", "worksFor": ORG, "url": DOMAIN + "/instruktori/#dalibor"},
@@ -689,9 +689,9 @@ def instruktori():
     return dict(path='/instruktori/', title='Instruktori Autoškole Lukić Brčko | Doc. dr Violeta, Dalibor i Vladana',
                 desc='Upoznaj instruktore Autoškole Lukić u Brčkom: teoriju predaje Doc. dr Violeta Lukić Vujadinović, doktor nauka iz saobraćaja, a vožnju vodi Dalibor Vujadinović.',
                 crumbs=[('/', 'Početna'), ('/instruktori/', 'Instruktori')], ld=ld,
-                hero=dict(chip='🎓 Ljudi koji te uče', h1='Instruktori <span>Autoškole Lukić</span>',
+                hero=dict(chip='Ljudi koji te uče', h1='Instruktori <span>Autoškole Lukić</span>',
                           lead='Ljudi koji te uče, a ne samo ispituju: predavač sa doktoratom iz oblasti saobraćaja i strpljivi instruktor vožnje.', big='VL',
-                          cta='<a href="tel:+38765537043" class="btn btn-y">📞 Violeta 065 537 043</a><a href="tel:+38765803456" class="btn btn-g">📞 Dalibor 065 803 456</a>'),
+                          cta='<a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Violeta 065 537 043</a><a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a>'),
                 body=body)
 
 
@@ -740,9 +740,9 @@ def teorija():
     return dict(path='/teorijska-nastava/', title='Teorijska nastava za vozački ispit u Brčkom | Autoškola Lukić',
                 desc='Teorijska nastava za vozački ispit u Brčkom: predavanja po grupama kod Doc. dr Violete Lukić Vujadinović, probni testovi, prva pomoć i moderna učionica.',
                 crumbs=[('/', 'Početna'), ('/teorijska-nastava/', 'Teorijska nastava')],
-                hero=dict(chip='🎓 Predavač sa doktoratom', h1='Teorijska nastava <span>u Brčkom</span>',
+                hero=dict(chip='Predavač sa doktoratom', h1='Teorijska nastava <span>u Brčkom</span>',
                           lead='Saobraćajni propisi u modernoj učionici, kod doktora nauka iz oblasti saobraćaja. Gradivo učiš s razumijevanjem, ne napamet.', big='Dr',
-                          cta='<a href="/upis/" class="btn btn-y">Kako se upisati →</a><a href="tel:+38765537043" class="btn btn-g">📞 065 537 043</a>'),
+                          cta='<a href="/upis/" class="btn btn-y">Kako se upisati</a><a href="tel:+38765537043" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a>'),
                 body=art(prose, side('/teorijska-nastava/')),
                 ld=[svc('Teorijska nastava za kandidate za vozače u Brčkom', '/teorijska-nastava/', 'Predavanja iz poznavanja propisa o bezbjednosti saobraćaja po grupama u Autoškoli Lukić, Brčko.')])
 
@@ -777,7 +777,7 @@ def upis():
 <h2>6. Časovi vožnje</h2>
 <p>Vožnja sa strpljivim instruktorom, od osnovnih radnji vozilom do samostalne vožnje kroz grad i van naselja. Termine dogovaraš s instruktorom Daliborom na {TD}.</p>
 
-<h2>7. Praktični ispit i <em>vozačka u rukama</em> 🏁</h2>
+<h2>7. Praktični ispit i <em>vozačka u rukama</em> <svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/></svg></h2>
 <p>Vožnja pred ispitnom komisijom koju imenuju nadležni organi Brčko distrikta. Komisija procjenjuje da li si osposobljen za sigurno upravljanje vozilom. Nakon položenog ispita podnosiš zahtjev za izdavanje vozačke dozvole nadležnom organu.</p>
 
 <div class="note"><b>Autoškola na rate</b>Ako ti odmah ne odgovara plaćanje cijele obuke, u Autoškoli Lukić možeš platiti na rate. Pozovi za uslove i termin upisa u Brčkom.</div>
@@ -785,7 +785,7 @@ def upis():
 <h2>Nakon ispita: <em>prve dvije godine</em></h2>
 <p>Vozači koji su dobili dozvolu za A1, A, B ili C1 kategoriju prve dvije godine ne smiju voziti brže od 70 km/h na putu, 90 km/h na brzom putu i 120 km/h na autoputu, ne smiju vući priključno vozilo i ne smiju organizovano prevoziti djecu. Tako propisuje {ZAKON}.</p>
 {NOVA_PRAVILA}
-<p><a class="btn btn-y" href="/kontakt/">Dogovori upis →</a></p>'''
+<p><a class="btn btn-y" href="/kontakt/">Dogovori upis</a></p>'''
     howto = {"@type": "HowTo", "name": "Kako do vozačke dozvole u Brčkom", "inLanguage": "bs",
              "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t} for i, (n, t) in enumerate([
                  ('Pripremi dokumente', 'Važeća lična karta, prijava boravka i ljekarsko uvjerenje o zdravstvenoj sposobnosti za vozača.'),
@@ -798,7 +798,7 @@ def upis():
     return dict(path='/upis/', title='Kako do vozačke dozvole u Brčkom: upis i dokumenti | Lukić',
                 desc='Vodič za upis u autoškolu u Brčkom: potrebni dokumenti, ljekarsko uvjerenje, prva pomoć, teorijski i praktični ispit, plaćanje na rate. Autoškola Lukić.',
                 crumbs=[('/', 'Početna'), ('/upis/', 'Upis')], ld=[howto],
-                hero=dict(chip='📋 Vodič za kandidate', h1='Kako do vozačke dozvole <span>u Brčkom</span>',
+                hero=dict(chip='Vodič za kandidate', h1='Kako do vozačke dozvole <span>u Brčkom</span>',
                           lead='Dokumenti, redoslijed ispita i savjeti. Sve što trebaš znati prije upisa, na jednom mjestu.', big='1·7'),
                 body=art(prose, side('/upis/')))
 
@@ -836,12 +836,12 @@ def cjenovnik():
 
 <h2>Dodatni časovi</h2>
 <p>Ako ti nakon fonda časova treba još vožnje prije ispita, dogovaramo dodatne časove. Cilj nam je da na ispit izađeš spreman.</p>
-<p><a class="btn btn-y" href="tel:+38765537043">📞 Zatraži ponudu: 065 537 043</a></p>''', side('/cjenovnik/'), alt=True)
+<p><a class="btn btn-y" href="tel:+38765537043"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Zatraži ponudu: 065 537 043</a></p>''', side('/cjenovnik/'), alt=True)
     faq = [('Koliko košta autoškola u Brčkom?', HOME_FAQ[2][1]), ('Mogu li autoškolu platiti na rate?', HOME_FAQ[3][1])]
     return dict(path='/cjenovnik/', title='Cijena autoškole u Brčkom i plaćanje na rate | Autoškola Lukić',
                 desc='Cijene obuke u Autoškoli Lukić Brčko: gotovinsko plaćanje ili plaćanje na rate. Paket uključuje teoriju, fond časova vožnje i polaganje ispita.',
                 crumbs=[('/', 'Početna'), ('/cjenovnik/', 'Cjenovnik')], faq=faq,
-                hero=dict(chip='💳 Plaćanje na rate', h1='Cijene obuke i <span>plaćanje na rate</span>',
+                hero=dict(chip='Plaćanje na rate', h1='Cijene obuke i <span>plaćanje na rate</span>',
                           lead='Jasne cijene i način plaćanja koji ti odgovara. Odjednom ili na rate, bez skrivenih troškova.', big='KM'),
                 body=body)
 
@@ -858,7 +858,7 @@ def galerija():
     return dict(path='/galerija/', title='Galerija: položili su! Kandidati Autoškole Lukić Brčko',
                 desc='Fotografije kandidata Autoškole Lukić iz Brčkog nakon položenog vozačkog ispita i sa teorijske nastave. Vozačka u ruke, osmijeh na licu.',
                 crumbs=[('/', 'Početna'), ('/galerija/', 'Galerija')], ld=ld, prio='0.6', images=[f'/img/galerija/{f}.webp' for f, a, c in GAL],
-                hero=dict(chip='📸 Naši kandidati', h1='Položili su! <span>Naši kandidati</span>',
+                hero=dict(chip='Naši kandidati', h1='Položili su! <span>Naši kandidati</span>',
                           lead='Vozačka u ruke, osmijeh na licu. Pogledaj kandidate koji su vozačku dozvolu stekli u Autoškoli Lukić.', big='✓'),
                 body=body)
 
@@ -903,7 +903,7 @@ def pitanja():
     return dict(path='/pitanja/', title='Česta pitanja o autoškoli: upis, cijena, rate i ispit | Lukić',
                 desc='Odgovori na najčešća pitanja kandidata: upis, dokumenti, godine po kategorijama, cijena i rate, predavanja, prva pomoć i vozački ispit u Brčkom.',
                 crumbs=[('/', 'Početna'), ('/pitanja/', 'Česta pitanja')], faq=flat,
-                hero=dict(chip='❓ Pitanja i odgovori', h1='Česta pitanja o <span>autoškoli u Brčkom</span>',
+                hero=dict(chip='Pitanja i odgovori', h1='Česta pitanja o <span>autoškoli u Brčkom</span>',
                           lead='Sve što kandidati najčešće pitaju prije upisa, na jednom mjestu. Ako odgovor nije ovdje, nazovi nas.', big='?'),
                 body=body)
 
@@ -913,11 +913,11 @@ def kontakt():
     body = f'''<section class="sec"><div class="wrap">
 <div class="ct rvl" style="margin-top:0">
   <div class="card tilt"><i class="gl"></i>
-    <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>Tina Ujevića 8, 76100 Brčko</b></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Violeta: upis, cijene, rate, predavanja</small><a href="tel:+38765537043"><b>065 537 043</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📞</div><div><small>Dalibor: termini časova vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">💬</div><div><small>SMS poruka</small><a href="sms:+38765537043"><b>Pošalji poruku Violeti</b></a></div></div>
-    <div class="row"><div class="ico" aria-hidden="true">📸</div><div><small>Instagram</small><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener"><b>@autoskolalukic</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Adresa</small><b>Tina Ujevića 8, 76100 Brčko</b></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Violeta: upis, cijene, rate, predavanja</small><a href="tel:+38765537043"><b>065 537 043</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><small>Dalibor: termini časova vožnje</small><a href="tel:+38765803456"><b>065 803 456</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><small>SMS poruka</small><a href="sms:+38765537043"><b>Pošalji poruku Violeti</b></a></div></div>
+    <div class="row"><div class="ico" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></div><div><small>Instagram</small><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener"><b>@autoskolalukic</b></a></div></div>
   </div>
   <div class="map">
     <iframe title="Mapa: Autoškola Lukić, Tina Ujevića 8, Brčko" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tina+Ujevi%C4%87a+8+Br%C4%8Dko+76100&amp;output=embed"></iframe>
@@ -937,9 +937,9 @@ def kontakt():
     return dict(path='/kontakt/', title='Kontakt | Autoškola Lukić, Tina Ujevića 8, Brčko, 065 537 043',
                 desc='Kontakt Autoškole Lukić: Tina Ujevića 8, 76100 Brčko. Upis i informacije: Violeta, 065 537 043. Časovi vožnje: Dalibor, 065 803 456. Mapa i navigacija.',
                 crumbs=[('/', 'Početna'), ('/kontakt/', 'Kontakt')], page_type='ContactPage', prio='0.9',
-                hero=dict(chip='📞 Javi nam se', h1='Autoškola Lukić: <span>kontakt i lokacija</span>',
+                hero=dict(chip='Javi nam se', h1='Autoškola Lukić: <span>kontakt i lokacija</span>',
                           lead='Pozovi, pošalji poruku ili svrati u Tina Ujevića 8. Rado odgovaramo na sva pitanja o obuci, ratama i kategorijama.', big='065',
-                          cta='<a href="tel:+38765537043" class="btn btn-y">📞 Violeta 065 537 043</a><a href="tel:+38765803456" class="btn btn-g">📞 Dalibor 065 803 456</a>'),
+                          cta='<a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Violeta 065 537 043</a><a href="tel:+38765803456" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Dalibor 065 803 456</a>'),
                 body=body)
 
 
@@ -974,9 +974,9 @@ def predavanja():
     return dict(path='/predavanja/', title='Raspored predavanja po grupama | Autoškola Lukić Brčko',
                 desc='Raspored teorijske nastave u Autoškoli Lukić Brčko: grupe, kategorije, termini, teme, predavač i mjesto održavanja.',
                 crumbs=[('/', 'Početna'), ('/predavanja/', 'Predavanja')], freq='daily', prio='0.8',
-                hero=dict(chip='🗓️ Ažurira se redovno', h1='Raspored <span>predavanja</span>',
+                hero=dict(chip='Ažurira se redovno', h1='Raspored <span>predavanja</span>',
                           lead='Termini teorijske nastave po grupama: datum, vrijeme, tema, predavač i mjesto održavanja.', big='17:00',
-                          cta='<a href="#pv-list" class="btn btn-y">📅 Pogledaj termine</a><a href="tel:+38765537043" class="btn btn-g">📞 065 537 043</a>'),
+                          cta='<a href="#pv-list" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Pogledaj termine</a><a href="tel:+38765537043" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a>'),
                 body=body, scripts=['/assets/postavke.js', '/podaci/predavanja.js', '/assets/podaci.js'])
 
 
@@ -993,19 +993,19 @@ def novosti():
     return dict(path='/novosti/', title='Novosti i obavještenja | Autoškola Lukić Brčko',
                 desc='Najnovije objave Autoškole Lukić iz Brčkog: upis novih grupa, termini predavanja, obavještenja i čestitke kandidatima koji su položili vozački ispit.',
                 crumbs=[('/', 'Početna'), ('/novosti/', 'Novosti')], freq='daily', prio='0.7', page_type='CollectionPage',
-                hero=dict(chip='📣 Objave sa Facebooka', h1='Novosti iz <span>Autoškole Lukić</span>',
+                hero=dict(chip='Objave sa Facebooka', h1='Novosti iz <span>Autoškole Lukić</span>',
                           lead='Obavještenja o upisu, terminima i ispitima te čestitke kandidatima. Violetine objave sa Facebooka na jednom mjestu.', big='Novo',
-                          cta='<a href="tel:+38765537043" class="btn btn-y">📞 065 537 043</a><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener" class="btn btn-g">📸 Instagram</a>'),
+                          cta='<a href="tel:+38765537043" class="btn btn-y"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 065 537 043</a><a href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener" class="btn btn-g"><svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg> Instagram</a>'),
                 body=body, scripts=['/assets/postavke.js', '/podaci/objave.js', '/assets/podaci.js'])
 
 
 def p404():
     return dict(path='/404.html', title='Stranica nije pronađena | Autoškola Lukić Brčko', desc='Tražena stranica ne postoji.',
                 crumbs=[('/', 'Početna'), ('/404.html', 'Stranica nije pronađena')], robots='noindex,follow', sitemap=False,
-                hero=dict(chip='🚧 Skretanje', h1='Ups, pogrešno <span>skretanje</span>',
+                hero=dict(chip='Skretanje', h1='Ups, pogrešno <span>skretanje</span>',
                           lead='Ova stranica ne postoji ili je premještena. Vrati se na početnu ili odaberi neku od stranica ispod.', big='404',
                           cta='<a href="/" class="btn btn-y">← Početna</a><a href="/kontakt/" class="btn btn-g">Kontakt</a>'),
-                body=related('Možda tražiš <em>ovo</em>', [('/b-kategorija/', 'B', 'B kategorija', 'Najtraženija obuka.'), ('/upis/', '📝', 'Upis', 'Kako do vozačke dozvole.'), ('/kontakt/', '📞', 'Kontakt', 'Pozovi i dogovori upis.')], alt=False))
+                body=related('Možda tražiš <em>ovo</em>', [('/b-kategorija/', 'B', 'B kategorija', 'Najtraženija obuka.'), ('/upis/', '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg>', 'Upis', 'Kako do vozačke dozvole.'), ('/kontakt/', '<svg class="ic" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>', 'Kontakt', 'Pozovi i dogovori upis.')], alt=False))
 
 
 def pages():
