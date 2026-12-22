@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 
 DP = open('dplogo.svg', encoding='utf-8').read().replace('class="dpsvg"', 'class="dplogo"')
 
-LOGO = ('<svg width="44" height="61" viewBox="19 2 83 116"><g transform="translate(2 0)">'
+LOGO = ('<svg width="96" height="134" viewBox="19 2 83 116"><g transform="translate(2 0)">'
         '<path d="M30 59V15H60A22 22 0 0 1 60 59Z" fill="none" stroke="#1F2329" stroke-width="18"/>'
         '<path d="M30 59H64A23 23 0 0 1 64 105H30Z" fill="none" stroke="#C2410C" stroke-width="18"/>'
         '<path d="M30 59V15H60A22 22 0 0 1 60 59" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray="5 5"/>'
@@ -14,22 +14,22 @@ html = f'''<!doctype html><html><head><meta charset="utf-8"><style>
 body{{width:1200px;height:630px;background:#F4F1EC;font-family:Inter,sans-serif;color:#1F2329;position:relative;overflow:hidden}}
 .top{{position:absolute;left:0;right:0;top:0;height:10px;background:#1F2329}}
 .top i{{position:absolute;left:0;top:0;bottom:0;width:50%;background:#C2410C}}
-.mid{{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:20px}}
-.hd{{display:flex;align-items:center;gap:18px}}
-h1{{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:70px;line-height:1;letter-spacing:-2px}}
+.mid{{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:6px}}
+.hd{{display:flex;align-items:center;gap:22px}}
+h1{{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:104px;line-height:.95;letter-spacing:-3.5px;text-align:left}}
 h1 em{{font-style:normal;color:#C2410C}}
-.lg{{display:flex;gap:16px;margin-top:44px}}
-.box{{width:288px;height:120px;background:#fff;border:1px solid #D9D4CC;display:flex;align-items:center;justify-content:center}}
+.lg{{display:flex;gap:14px;margin-top:40px}}
+.box{{width:306px;height:150px;background:#fff;border:1px solid #D9D4CC;display:flex;align-items:center;justify-content:center}}
 .lk{{display:flex;align-items:center;gap:14px}}
-.lk i{{width:66px;height:66px;background:#FFCC00;color:#1A1A1A;display:grid;place-items:center;font:900 38px Montserrat,sans-serif;font-style:normal;border-radius:4px}}
-.lk span{{font:900 34px/1 Montserrat,sans-serif;color:#1A1A1A;letter-spacing:-.5px;text-align:left}}
-.lk small{{display:block;font:700 14px Montserrat,sans-serif;letter-spacing:2px;color:#6B5F5F;margin-bottom:5px}}
-.dplogo{{width:220px;height:auto}}
-.u{{margin-top:40px;font-size:21px;font-weight:600;color:#5B616B;letter-spacing:.02em}}
+.lk i{{width:80px;height:80px;background:#FFCC00;color:#1A1A1A;display:grid;place-items:center;font:900 46px Montserrat,sans-serif;font-style:normal;border-radius:4px}}
+.lk span{{font:900 42px/1 Montserrat,sans-serif;color:#1A1A1A;letter-spacing:-.5px;text-align:left}}
+.lk small{{display:block;font:700 16px Montserrat,sans-serif;letter-spacing:2px;color:#6B5F5F;margin-bottom:5px}}
+.dplogo{{width:270px;height:auto}}
+.u{{margin-top:30px;font-size:24px;font-weight:600;color:#5B616B;letter-spacing:.02em}}
 </style></head><body>
 <div class="top"><i></i></div>
 <div class="mid">
-<div class="hd">{LOGO}<h1>Autoškole <em>Brčko</em></h1></div>
+<div class="hd">{LOGO}<h1>Autoškole<br><em>Brčko</em></h1></div>
 <div class="lg">
 <div class="box"><div class="lk"><i>L</i><span><small>AUTOŠKOLA</small>Lukić</span></div></div>
 <div class="box">{DP}</div>
