@@ -978,3 +978,58 @@ main .btn,.fin .btn{white-space:normal!important}
   .stage .chips{gap:10px!important}
   .stage .fs{padding:12px 12px!important}
 }
+
+/* ======================================================================
+   TELEFON: miran, pregledan raspored (manje ukrasa, jednaki razmaci,
+   naslovi lijevo, ravne kartice s tankim rubom)
+   ====================================================================== */
+@media(max-width:600px){
+  /* ukrasi koji zatrpavaju ekran */
+  .orb,.road,.curb,.mq,.coin-wrap,.fin .scene,.phero .big,.gl{display:none!important}
+  .hero{padding-bottom:8px!important}
+  .hg{padding-bottom:28px!important}
+  /* sekcije: isti razmak, naslov i podnaslov lijevo */
+  .sec{padding:44px 0!important}
+  .sec+.sec{border-top:1px solid var(--calm-line)}
+  .sec.alt{background:var(--calm-alt)!important}
+  h2.t{text-align:left!important;font-size:1.45rem!important;line-height:1.22!important;margin:0!important}
+  h2.t em{background:none!important;color:var(--calm-acc)!important;padding:0!important;text-decoration:none!important}
+  .sub{text-align:left!important;margin:8px 0 0!important;font-size:.95rem!important}
+  .ctr{text-align:left!important;margin-top:16px!important}
+  .more-link{font-size:.95rem}
+  /* kartice: ravne, tanki rub, bez sjena i nagiba */
+  .card{box-shadow:none!important;border:1px solid var(--calm-line)!important;border-radius:14px!important;transform:none!important;background:#fff}
+  .card:hover{transform:none!important}
+  .g4,.facts,.steps,.hub,.team,.gal,.quick{margin-top:20px!important}
+  .g4{gap:10px!important}
+  .g4 .card{padding:16px!important;display:grid;grid-template-columns:36px 1fr;column-gap:12px;align-items:start}
+  .g4 .card .ico{width:36px!important;height:36px!important;font-size:18px!important;margin:0!important;box-shadow:none!important;grid-row:1/span 2;position:static!important}
+  .g4 .card h3{margin:6px 0 4px!important;font-size:1rem!important}
+  .g4 .card p{margin:0!important;font-size:.9rem;grid-column:2}
+  /* činjenice: jednostavna lista */
+  .facts{gap:8px!important}
+  .facts li{box-shadow:none!important;border:1px solid var(--calm-line)!important;border-left:3px solid var(--calm-acc)!important;border-radius:10px!important;padding:10px 12px!important}
+  /* koraci */
+  .steps .step::before{box-shadow:none!important}
+  /* brzi upis */
+  .quick{box-shadow:none!important;border-radius:16px!important;padding:20px!important}
+  /* kategorije */
+  .hub.cat .card .lt2{box-shadow:none!important}
+  /* instruktori */
+  .team .card{padding:16px!important;flex-direction:row!important;text-align:left!important;gap:14px!important;align-items:flex-start!important}
+  .team .av{width:48px!important;height:48px!important;font-size:16px!important;flex:none;box-shadow:none!important}
+  /* pitanja */
+  .faqw .card,.faqh{box-shadow:none!important}
+  .fq{box-shadow:none!important}
+  /* traka za rate i završni poziv */
+  .rate-band{padding:22px 0!important}
+  .rate-band .wrap{text-align:left!important;display:flex;flex-direction:column;align-items:stretch;gap:12px}
+  .rate-band .btn{width:100%}
+  .fin{padding:40px 0!important}
+  .fin .fg{grid-template-columns:1fr!important}
+  .fin .cta{grid-template-columns:1fr!important}
+  .fin .cta .btn{min-height:52px}
+  /* dugmad bez debelog "3D" ruba */
+  .btn{box-shadow:none!important}
+}
+@media(max-width:600px){:root{--calm-line:#E3E8F4;--calm-alt:#F7F9FE;--calm-acc:#1D4ED8}}
