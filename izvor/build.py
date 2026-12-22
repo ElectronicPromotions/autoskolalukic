@@ -18,7 +18,7 @@ SKOLE = {
         'telefoni': [('Violeta', '065 537 043'), ('Dalibor', '065 803 456')],
         'email': '',
         'radno': '',
-        'facebook': 'https://www.facebook.com/autoskola.lukic',
+        'facebook': 'https://www.facebook.com/profile.php?id=100063644798651',
         'kategorije': ['A', 'B', 'C1', 'C', 'CE', 'D'],
         'opis': '25 godina iskustva. Teorijsku nastavu drži doktor nauka iz oblasti saobraćaja. Moguće plaćanje na rate.',
         'boja': '#C2410C',

@@ -8,7 +8,7 @@ window.POSTAVKE = {
   // Link na Facebook STRANICU (Page), npr. "https://www.facebook.com/autoskolalukic"
   // Kad se upiše, na stranici /novosti/ se automatski prikazuju najnovije objave sa te stranice.
   // Ako ostane prazno, prikazuju se samo objave upisane u podaci/objave.js (ili u Google tabeli ispod).
-  facebookStranica: "https://www.facebook.com/autoskola.lukic",
+  facebookStranica: "https://www.facebook.com/profile.php?id=100063644798651",
 
   // 2) GOOGLE TABELE (opcionalno, najlakše za uređivanje sa telefona)
   // Ako se ovdje upiše link na Google tabelu objavljenu kao CSV, sajt čita podatke iz nje
