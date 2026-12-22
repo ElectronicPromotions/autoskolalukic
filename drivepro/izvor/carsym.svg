@@ -13,7 +13,7 @@
 <path d="M248 62 L276 62 L226 114 L204 114Z" fill="rgba(255,255,255,.16)"/>
 <path d="M190 112 q-3 -15 12 -17 h12 q5 0 5 6 v9 q0 4 -6 4 z" fill="#1b1e24"/>
 <path d="M192 122 Q186 150 192 170 M324 118 V196 M428 116 Q436 136 428 152" stroke="rgba(0,0,0,.55)" stroke-width="2" fill="none"/>
-<rect x="290" y="132" width="22" height="5" rx="2.5" fill="#1b1e24"/><rect x="398" y="130" width="22" height="5" rx="2.5" fill="#1b1e24"/>
+<rect x="290" y="125" width="22" height="5" rx="2.5" fill="#1b1e24"/><rect x="398" y="124" width="22" height="5" rx="2.5" fill="#1b1e24"/>
 <path d="M54 146 L116 132 L118 141 L57 155 Z" fill="#2A2F38"/><path d="M60 148 L112 137 L113 140 L61 151 Z" fill="#EAF1FF"/><path d="M60 160 L104 152" stroke="#EAF1FF" stroke-width="2.5" stroke-linecap="round"/>
 <path d="M44 174 Q62 170 86 172 L84 190 Q64 190 46 192 Z" fill="#20242b"/><path d="M52 181 H78" stroke="#3a3f48" stroke-width="2"/>
 <path d="M534 120 L560 126 Q562 130 562 138 L538 134 Z" fill="#E0393E"/>
