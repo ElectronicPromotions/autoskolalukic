@@ -3,7 +3,7 @@
 <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#626973"/><stop offset="1" stop-color="#14171b"/></linearGradient>
 <linearGradient id="cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f3f6"/><stop offset="1" stop-color="#9aa2ae"/></linearGradient></defs>
 <ellipse cx="300" cy="249" rx="272" ry="8" fill="rgba(0,0,0,.32)"/>
-<path fill="url(#cb)" d="M46 206 L42 172 Q40 152 56 143 Q92 130 150 121 Q160 119 172 118 L230 62 L236 54 Q240 46 252 46 L430 46 Q456 46 474 58 L516 92 Q524 98 534 104 L550 114 Q562 122 562 142 L562 198 Q562 214 548 214 L58 214 Q44 214 44 206 Z"/>
+<path fill="url(#cb)" d="M46 206 L42 172 Q40 152 56 143 Q92 130 150 121 Q160 119 172 118 L230 62 L236 54 Q240 46 252 46 L430 46 Q456 46 474 58 L516 92 Q524 98 534 104 L550 114 Q562 122 562 142 L562 198 Q562 214 548 214 L58 214 Q44 214 44 206 Z" stroke="none" stroke-width="1.5"/>
 <path fill="#FFFFFF" d="M324 206 L324 152 Q330 132 392 128 L552 122 Q560 128 560 142 L562 206 Z"/>
 <path d="M44 150 L172 126 L330 122 L556 124" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/>
 <path d="M60 178 L170 170 M440 168 L556 164" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="2"/>
@@ -14,7 +14,7 @@
 <path d="M190 112 q-3 -15 12 -17 h12 q5 0 5 6 v9 q0 4 -6 4 z" fill="#1A1A1A"/>
 <path d="M192 122 Q186 150 192 170 M324 118 V196 M428 116 Q436 136 428 152" stroke="rgba(0,0,0,.55)" stroke-width="2" fill="none"/>
 <rect x="290" y="132" width="22" height="5" rx="2.5" fill="#1b1e24"/><rect x="398" y="130" width="22" height="5" rx="2.5" fill="#1b1e24"/>
-<path d="M54 145 L114 131 L116 138 L58 153 Z" fill="#fff4b8"/><path d="M60 160 L104 152" stroke="#fff4b8" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M54 146 L116 132 L118 141 L57 155 Z" fill="#2A2F38"/><path d="M60 148 L112 137 L113 140 L61 151 Z" fill="#fff4b8"/><path d="M60 160 L104 152" stroke="#fff4b8" stroke-width="2.5" stroke-linecap="round"/>
 <path d="M44 174 Q62 170 86 172 L84 190 Q64 190 46 192 Z" fill="#20242b"/><path d="M52 181 H78" stroke="#3a3f48" stroke-width="2"/>
 <path d="M534 120 L560 126 Q562 130 562 138 L538 134 Z" fill="#F97316"/>
 <path fill="#2A2F38" d="M44 192 L80 192 L80 214 L58 214 Q44 214 44 206 Z M186 196 H404 V214 H186 Z M516 192 H562 V204 Q562 214 548 214 H516 Z"/>
