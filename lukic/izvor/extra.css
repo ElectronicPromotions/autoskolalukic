@@ -629,3 +629,18 @@ main .btn,.fin .btn{white-space:normal!important}
 @media(max-width:600px){.hub.cat .card{grid-template-columns:auto 1fr!important}.hub.cat .card .lt2{min-width:44px}}
 @media(max-width:1299px){.mq #mq span{transform:none!important;transition:opacity .18s!important}.mq #mq span.on{transition:opacity .28s .2s!important}}
 @media(max-width:600px){.phero .cta{display:flex;flex-direction:column;gap:10px}.phero .cta .btn{width:100%!important;margin:0!important}}
+/* Telefon: ravnomjerni dijelovi (bez jedne duge i jedne kratke kolone) */
+@media(max-width:600px){
+  /* koraci: jedna kolona, broj lijevo, tekst desno, svi isti oblik */
+  .steps{grid-template-columns:1fr!important;gap:10px!important}
+  .steps .step,.steps .step:last-child{grid-column:auto!important;display:grid!important;grid-template-columns:44px 1fr;column-gap:14px;align-items:center;text-align:left;padding:14px 16px!important}
+  .steps .step::before{grid-row:1/span 2;margin:0!important;width:42px!important;height:42px!important;font-size:18px!important}
+  .steps .step h3{margin:0;font-size:1rem}
+  .steps .step p{margin:2px 0 0!important}
+  /* podnožje: svaka grupa preko cijele širine, linkovi u dvije jednake kolone */
+  footer .fgrid{grid-template-columns:1fr!important;gap:26px!important}
+  footer .fgrid>div:not(.fb){display:grid!important;grid-template-columns:1fr 1fr;column-gap:18px;row-gap:0}
+  footer .fgrid>div:not(.fb)>.fh{grid-column:1/-1;margin-bottom:6px}
+  footer .fgrid>div:last-child{grid-template-columns:1fr!important}
+  footer .fgrid div>a{width:auto!important}
+}
