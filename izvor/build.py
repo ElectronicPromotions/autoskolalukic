@@ -253,10 +253,6 @@ def home():
 <section class="wrap sec" id="upis">
 <div class="sec-h"><h2 class="d">Kako do vozačke</h2><p>Redoslijed je isti u obje škole. Tačan spisak dokumenata potvrdi pozivom prije upisa.</p></div>
 <ol class="steps">{koraci}</ol>
-<div class="pay">
-<div><h3 class="d">Plaćanje i uslovi</h3><p>Cijene ne objavljujemo jer se ponuda dogovara prema kategoriji i kandidatu. U obje škole moguće je plaćanje na rate. Uslove dogovaraš sa školom pri upisu.</p></div>
-<a class="btn" href="{tel(L['telefoni'][0][1])}">{PHONE} Lukić {e(L['telefoni'][0][1])}</a>
-</div>
 <div class="pay app" id="aplikacija">
 <div><h3 class="d">Aplikacija Driver Testovi – BiH</h3><p>Aplikacija za vježbanje testova za vozački ispit u BiH: pitanja iz propisa, raskrsnice, saobraćajni znakovi i prva pomoć, za kategorije A, B, C, D i T. Možeš učiti pitanje po pitanje ili uraditi simulaciju ispita s ograničenim vremenom. Preuzimanje je besplatno.</p></div>
 <div class="appb"><a class="btn" href="https://play.google.com/store/apps/details?id=com.drivertestovi" target="_blank" rel="noopener">Android<span class="sr">: Google Play (otvara se u novoj kartici)</span></a><a class="btn btn-d" href="https://apps.apple.com/app/id1588567492" target="_blank" rel="noopener">iPhone<span class="sr">: App Store (otvara se u novoj kartici)</span></a></div>

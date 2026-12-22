@@ -271,7 +271,7 @@ footer{margin-top:96px;background:var(--g);color:#fff}
 .ft a.ph{padding-block:3px}
 
 /* Aplikacija Driver Testovi – BiH */
-.pay.app{margin-top:14px;border-left-color:var(--g);background:#fff;border:1px solid var(--line);border-left:4px solid var(--g)}
+.pay.app{margin-top:28px;border-left-color:var(--g);background:#fff;border:1px solid var(--line);border-left:4px solid var(--g)}
 .appb{display:flex;gap:10px;flex-wrap:wrap}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .btn.btn-d{background:var(--g)}.btn.btn-d:hover{background:#000}
