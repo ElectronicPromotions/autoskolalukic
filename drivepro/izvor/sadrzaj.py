@@ -702,9 +702,15 @@ def teorija():
 <li><strong>Početak nakon upisa.</strong> Termine i mjesto predavanja dobijaš prilikom upisa.</li>
 <li><strong>Sedam radnih dana.</strong> Toliko traje teoretska nastava iz propisa za B kategoriju.</li>
 <li><strong>Primjeri iz stvarnog saobraćaja.</strong> Raskrsnice i situacije koje svaki vozač u Brčkom poznaje.</li>
-<li><strong>Probni testovi.</strong> Vježbaš pitanja kakva te čekaju na teorijskom ispitu.</li>
+<li><strong>Probni testovi.</strong> Vježbaš pitanja kakva te čekaju na teorijskom ispitu. Kod kuće možeš vježbati i u <a href="#aplikacija">aplikaciji Driver Testovi – BiH</a>.</li>
 <li><strong>Teorijski ispit.</strong> Kada si spreman, prijavljujemo te na ispit.</li>
 </ol>
+
+<h2 id="aplikacija">Aplikacija <em>Driver Testovi – BiH</em></h2>
+<div class="appk"><span class="appk-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span><div class="appk-b">
+<p>Za učenje testova preporučujemo aplikaciju <strong>Driver Testovi – BiH</strong>. Aplikacija za vježbanje testova za vozački ispit u BiH: pitanja iz propisa, raskrsnice, saobraćajni znakovi i prva pomoć, za kategorije A, B, C, D i T. Možeš učiti pitanje po pitanje ili uraditi simulaciju ispita s ograničenim vremenom. Preuzimanje je besplatno.</p>
+<div class="appk-a"><a class="btn btn-y" href="https://play.google.com/store/apps/details?id=com.drivertestovi" target="_blank" rel="noopener">Android · Google Play<span class="sr"> (otvara se u novoj kartici)</span></a><a class="btn btn-b" href="https://apps.apple.com/app/id1588567492" target="_blank" rel="noopener">iPhone · App Store<span class="sr"> (otvara se u novoj kartici)</span></a></div>
+</div></div>
 
 <h2>Prva pomoć</h2>
 <p>Svaki kandidat za vozača prolazi i obuku iz prve pomoći te polaže ispit iz prve pomoći. Obuka traje dva dana. Prema Zakonu o osnovama bezbjednosti saobraćaja na putevima u BiH, osposobljavanje kandidata iz prve pomoći obavlja Crveni krst. Pomoći ćemo ti da je uklopiš u raspored.</p>
