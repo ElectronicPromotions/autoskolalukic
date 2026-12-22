@@ -590,6 +590,30 @@ def kategorije():
 # ---------------------------------------------------------------- O NAMA
 def o_nama():
     prose = f'''
+<h2>O nama i <em>sistem kvaliteta</em></h2>
+<p class="lead">Kada kandidatu kažemo kada može početi da vozi, on oko tog dogovora planira svoj posao, školu i porodicu. Zato je poštovanje njegovog vremena dio kvaliteta obuke.</p>
+<p>U Auto školi Lukić imamo veliki broj kandidata i instruktora, a dobar dio posla koji sve to povezuje odvija se u kancelariji.</p>
+<p>Dalibor vodi prijave, ugovore i administraciju, koordinira poslove oko knjigovodstva i pravi rasporede za cijeli tim. Ja s kolegama vodim teorijsku nastavu i učestvujem u obuci, a naši instruktori na praktičnim časovima prate kako svaki kandidat napreduje. Kad su ti poslovi usklađeni, kandidat zna kome se javlja, kada počinje i kojim tempom može da nastavi.</p>
+<p>Kad autoškola primi više kandidata nego što njen tim može redovno da obučava, zastoj se često prvo vidi poslije teorije. Kandidat čeka prvi čas, između vožnji nastaju duge pauze, a svaki pomjereni termin mora ponovo da stane u već popunjen raspored. Instruktori pokušavaju nadoknaditi zaostatak. Ako to potraje, raste rizik od profesionalnog sagorijevanja. Kandidat koji više puta mora da mijenja svoje planove počinje da gubi povjerenje u dogovor.</p>
+
+<h3>Kako radimo po standardima</h3>
+<p>Standardizacija rada znači da se za svaki korak obuke zna ko je odgovoran, kojim redom se posao odvija i koju informaciju kandidat treba da dobije. Program osposobljavanja, dokumentaciju i evidencije autoškola u Bosni i Hercegovini uređuje <a href="https://mo.ks.gov.ba/legislativa/pravilnik-o-osposobljavanju-za-vozaca-motornih-vozila" target="_blank" rel="noopener">Pravilnik o osposobljavanju za vozača motornih vozila<span class="sr"> (otvara se u novoj kartici)</span></a>.</p>
+<ul>
+<li><strong>Upis i dokumentacija.</strong> Prijava, ugovor i informacije o početku obuke povezani su na jednom mjestu, u kancelariji autoškole.</li>
+<li><strong>Planiranje termina.</strong> Raspored usklađujemo s raspoloživošću instruktora i vozila i s obavezama prema kandidatima koji su već u obuci. Tako pri dogovoru o početku vožnje možemo da sagledamo i ritam narednih časova.</li>
+<li><strong>Teorijska i praktična obuka.</strong> Znanje o propisima i situacijama u saobraćaju kandidat primjenjuje na praktičnim časovima. Instruktor prati koje radnje kandidat izvodi samostalno i šta još treba da uvježba.</li>
+</ul>
+
+<h3>Međunarodni standardi kao stručni okvir</h3>
+<ul>
+<li><strong>ISO 9001</strong> postavlja zahtjeve za upravljanje kvalitetom, uključujući jasne odgovornosti, praćenje rezultata rada i stalno unapređivanje procesa. <a href="https://www.iso.org/standard/9001" target="_blank" rel="noopener">ISO 9001<span class="sr"> (otvara se u novoj kartici)</span></a></li>
+<li><strong>ISO 21001</strong> odnosi se na organizacije koje pružaju obrazovanje i obuku. Usmjeren je na potrebe polaznika, organizaciju učenja i unapređivanje njegovih ishoda. <a href="https://www.iso.org/standard/21001" target="_blank" rel="noopener">ISO 21001<span class="sr"> (otvara se u novoj kartici)</span></a></li>
+<li><strong>ISO 39001</strong> odnosi se na upravljanje bezbjednošću drumskog saobraćaja. Pomaže organizacijama da prepoznaju rizike na koje mogu uticati i prate učinak mjera za njihovo smanjenje. <a href="https://www.iso.org/standard/44958.html" target="_blank" rel="noopener">ISO 39001<span class="sr"> (otvara se u novoj kartici)</span></a></li>
+</ul>
+
+<p>Ponosna sam na Dalibora i cijeli naš tim. Vidim koliko dogovora stoji iza jedne sedmice uredno održanih časova. A kandidat taj rad najbolje osjeti kada poslije teorije može da nastavi s vožnjom u dogovorenom ritmu i da se na času posveti onome zbog čega je došao — da nauči da vozi.</p>
+<p class="potpis"><strong>Doc. dr Violeta Lukić Vujadinović</strong><br>Auto škola Lukić</p>
+
 <h2>Autoškola Lukić, <em>25 godina</em> u Brčkom</h2>
 <p class="lead">Autoškola Lukić već četvrt vijeka osposobljava vozače u Brčkom. Generacije kandidata iz grada i okolnih mjesta, Bijele, Brke, Gornjeg Rahića, Maoče i cijelog Brčko distrikta, svoju prvu vožnju odvezle su upravo s nama.</p>
 <p>Za 25 godina mijenjali su se propisi, vozila i ispiti, ali naš pristup je ostao isti: kandidat treba da razumije saobraćaj i da se u njemu osjeća sigurno, a ne samo da prođe ispit.</p>
@@ -694,9 +718,13 @@ def teorija():
 <li><strong>Grupe.</strong> Nakon upisa ulaziš u grupu za predavanja. Termine predavanja dobijaš prilikom upisa.</li>
 <li><strong>Moderna učionica</strong> u ulici Tina Ujevića 8, Brčko.</li>
 <li><strong>Primjeri iz stvarnog saobraćaja.</strong> Raskrsnice i situacije koje svaki vozač u Brčkom poznaje.</li>
-<li><strong>Probni testovi.</strong> Vježbaš pitanja kakva te čekaju na teorijskom ispitu.</li>
+<li><strong>Probni testovi.</strong> Vježbaš pitanja kakva te čekaju na teorijskom ispitu. <a href="#ispitna-pitanja">Ispitna pitanja za vježbu</a> su i na ovoj stranici.</li>
 <li><strong>Teorijski ispit.</strong> Kada si spreman, prijavljujemo te na ispit.</li>
 </ol>
+
+<h2 id="ispitna-pitanja">Ispitna pitanja <em>za vježbu</em></h2>
+<p>Pitanja iz testa podijeljena po oblastima. Tačan odgovor je u svakom pitanju označen precrtanim kvadratićem. Možeš ih otvoriti na telefonu ili preuzeti i odštampati.</p>
+<ul class="pdfl"><li class="pdfk"><span class="pdfk-i" aria-hidden="true">PDF</span><div class="pdfk-b"><h3>Opšta pitanja iz propisa</h3><p>Pitanja iz poznavanja propisa. Uz svako pitanje piše za koje kategorije važi.</p><p class="pdfk-m">PDF · 101 strana · 1,1 MB</p><div class="pdfk-a"><a class="btn btn-y" href="/dokumenti/ispitna-pitanja-opsti-dio.pdf" target="_blank" rel="noopener">Otvori<span class="sr"> PDF: Opšta pitanja iz propisa (otvara se u novoj kartici)</span></a><a class="btn btn-b" href="/dokumenti/ispitna-pitanja-opsti-dio.pdf" download>Preuzmi<span class="sr"> PDF: Opšta pitanja iz propisa, 1,1 MB</span></a></div></div></li><li class="pdfk"><span class="pdfk-i" aria-hidden="true">PDF</span><div class="pdfk-b"><h3>Raskrsnice</h3><p>Redoslijed prolaska vozila na raskrsnici, uz slike saobraćajnih situacija.</p><p class="pdfk-m">PDF · 22 strane · 2,1 MB</p><div class="pdfk-a"><a class="btn btn-y" href="/dokumenti/ispitna-pitanja-raskrsnice.pdf" target="_blank" rel="noopener">Otvori<span class="sr"> PDF: Raskrsnice (otvara se u novoj kartici)</span></a><a class="btn btn-b" href="/dokumenti/ispitna-pitanja-raskrsnice.pdf" download>Preuzmi<span class="sr"> PDF: Raskrsnice, 2,1 MB</span></a></div></div></li><li class="pdfk"><span class="pdfk-i" aria-hidden="true">PDF</span><div class="pdfk-b"><h3>Saobraćajni znakovi</h3><p>Značenje saobraćajnih znakova i kako postupiti kad naiđeš na njih.</p><p class="pdfk-m">PDF · 22 strane · 2,0 MB</p><div class="pdfk-a"><a class="btn btn-y" href="/dokumenti/ispitna-pitanja-saobracajni-znakovi.pdf" target="_blank" rel="noopener">Otvori<span class="sr"> PDF: Saobraćajni znakovi (otvara se u novoj kartici)</span></a><a class="btn btn-b" href="/dokumenti/ispitna-pitanja-saobracajni-znakovi.pdf" download>Preuzmi<span class="sr"> PDF: Saobraćajni znakovi, 2,0 MB</span></a></div></div></li></ul>
 
 <h2>Prva pomoć</h2>
 <p>Svaki kandidat za vozača prolazi i obuku iz prve pomoći te polaže ispit iz prve pomoći. Prema Zakonu o osnovama bezbjednosti saobraćaja na putevima u BiH, osposobljavanje kandidata iz prve pomoći obavlja Crveni krst. Pomoći ćemo ti da obuku iz prve pomoći uklopiš u raspored teorije.</p>
