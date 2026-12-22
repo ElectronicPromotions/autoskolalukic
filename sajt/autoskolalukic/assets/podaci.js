@@ -132,7 +132,7 @@
   }
 
   // objave
-  function fbCard(){return '<div class="fbx fbcard"><div class="fbh">f &nbsp;Autoškola Lukić na Facebooku</div><div class="fbc"><p>Obavještenja o upisu, terminima i ispitima, kao i čestitke kandidatima, Violeta objavljuje na Facebooku.</p><div class="fbb"><a class="btn btn-y" href="'+P.facebookStranica+'" target="_blank" rel="noopener">Otvori Facebook →</a><a class="btn btn-g" href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener">📸 Instagram</a></div></div></div>'}
+  function fbCard(){return '<div class="fbx fbcard"><div class="fbh">f &nbsp;Autoškola Lukić na Facebooku</div><div class="fbc"><p>Obavještenja o upisu, terminima i ispitima, kao i čestitke kandidatima, Violeta objavljuje na Facebooku.</p><div class="fbb"><a class="btn btn-y" href="'+P.facebookStranica+'" target="_blank" rel="noopener">Otvori Facebook →</a><a class="btn btn-b" href="https://www.instagram.com/autoskolalukic" target="_blank" rel="noopener">📸 Instagram</a></div></div></div>'}
   var FBOK=P.facebookPrikaz!==false;
   function fbEmbed(link,w){return '<div class="post embed"><iframe title="Objava sa Facebooka" loading="lazy" src="https://www.facebook.com/plugins/post.php?href='+encodeURIComponent(link)+'&show_text=true&width='+w+'" allow="encrypted-media; clipboard-write; picture-in-picture; web-share"></iframe></div>'}
   function postCard(o,autor,clamp,h){

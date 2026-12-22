@@ -258,7 +258,7 @@ def home():
 
 <section id="kontakt" class="sec alt">
   <div class="wrap">
-    <h2 class="t rvl">Autoškola Brčko: <em>kontakt i lokacija</em></h2>
+    <h2 class="t rvl">Autoškola DrivePro: <em>kontakt i lokacija</em></h2>
     <div class="ct rvl">
       <div class="card tilt"><i class="gl"></i>
         <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>{ADR}, 76100 Brčko</b></div></div>
@@ -883,7 +883,7 @@ def kontakt():
     return dict(path='/kontakt/', title='Kontakt | Autoškola DrivePro, Hasana Bećirevića 3, Brčko, 065 803 456',
                 desc='Kontakt Autoškole DrivePro: Hasana Bećirevića 3, 76100 Brčko. Upis, informacije i časovi vožnje: Dalibor, 065 803 456. Vladana: 065 858 411.',
                 crumbs=[('/', 'Početna'), ('/kontakt/', 'Kontakt')], page_type='ContactPage', prio='0.9',
-                hero=dict(chip='📞 Javi nam se', h1='Autoškola Brčko: <span>kontakt i lokacija</span>',
+                hero=dict(chip='📞 Javi nam se', h1='Autoškola DrivePro: <span>kontakt i lokacija</span>',
                           lead=f'Pozovi, pošalji poruku ili svrati u ulicu {ADR}. Rado odgovaramo na sva pitanja o obuci, ratama i kategorijama.', big='065',
                           cta='<a href="tel:+38765803456" class="btn btn-y">📞 Dalibor 065 803 456</a><a href="tel:+38765858411" class="btn btn-g">📞 Vladana 065 858 411</a>'),
                 body=body)

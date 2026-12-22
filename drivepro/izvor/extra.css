@@ -913,3 +913,34 @@ main .btn,.fin .btn{white-space:normal!important}
   .fq summary{padding:14px 46px 14px 0!important}
 }
 @media(max-width:599px){.appk-a .btn{flex:1 1 100%}}
+/* ===== Telefon: čist raspored ===== */
+/* traka s porukama: uvijek jedan red, poruke se ne preklapaju */
+@media(max-width:1299px){
+  .mq #mq{height:22px!important;min-height:0}
+  .mq #mq span,.mq #mq span.on{position:absolute!important;left:0;right:0;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+}
+@media(max-width:600px){
+  .mq{padding:11px 0!important}
+  .mq #mq span{font-size:12px!important;letter-spacing:.04em}
+  /* bez plutajućih dugmadi preko sadržaja */
+  #st{display:none!important}
+  .bkf{display:none!important}
+  /* povratak na Autoškole Brčko: mali krug u zaglavlju, lijevo od logotipa */
+  .bkb{display:inline-flex!important;width:38px;height:38px;padding:0!important;margin-right:10px!important;gap:0;justify-content:center;flex:none;box-shadow:none}
+  .bkb .bkt{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .bkb .bki{width:30px;height:30px}
+  .bkd{display:none!important}
+  .hd .logo .lt{font-size:15px}
+  /* kategorije: jedna kolona, kompaktne kartice (oznaka lijevo, tekst desno) */
+  .hub.cat{grid-template-columns:1fr!important;gap:12px!important}
+  .hub.cat .card{display:grid!important;grid-template-columns:52px 1fr;column-gap:14px;row-gap:2px;align-items:start;padding:18px!important;min-height:0!important;transform:none!important}
+  .hub.cat .card .lt2{grid-row:1/span 3;margin:0!important}
+  .hub.cat .card h3{margin:0!important;font-size:1.02rem}
+  .hub.cat .card p{margin:2px 0 0!important}
+  .hub.cat .card .more{margin-top:8px!important;position:static!important}
+  .hub.cat .card .tag{top:-10px!important}
+}
+@media(max-width:1299px){.mq #mq{overflow:hidden}}
+@media(max-width:600px){.hub.cat .card{grid-template-columns:auto 1fr!important}.hub.cat .card .lt2{min-width:44px}}
+@media(max-width:1299px){.mq #mq span{transform:none!important;transition:opacity .18s!important}.mq #mq span.on{transition:opacity .28s .2s!important}}
+@media(max-width:600px){.phero .cta{display:flex;flex-direction:column;gap:10px}.phero .cta .btn{width:100%!important;margin:0!important}}

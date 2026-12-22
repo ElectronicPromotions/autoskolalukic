@@ -253,7 +253,7 @@ def home():
 
 <section id="kontakt" class="sec alt">
   <div class="wrap">
-    <h2 class="t rvl">Autoškola Brčko: <em>kontakt i lokacija</em></h2>
+    <h2 class="t rvl">Autoškola Lukić: <em>kontakt i lokacija</em></h2>
     <div class="ct rvl">
       <div class="card tilt"><i class="gl"></i>
         <div class="row"><div class="ico" aria-hidden="true">📍</div><div><small>Adresa</small><b>Tina Ujevića 8, 76100 Brčko</b></div></div>
@@ -937,7 +937,7 @@ def kontakt():
     return dict(path='/kontakt/', title='Kontakt | Autoškola Lukić, Tina Ujevića 8, Brčko, 065 537 043',
                 desc='Kontakt Autoškole Lukić: Tina Ujevića 8, 76100 Brčko. Upis i informacije: Violeta, 065 537 043. Časovi vožnje: Dalibor, 065 803 456. Mapa i navigacija.',
                 crumbs=[('/', 'Početna'), ('/kontakt/', 'Kontakt')], page_type='ContactPage', prio='0.9',
-                hero=dict(chip='📞 Javi nam se', h1='Autoškola Brčko: <span>kontakt i lokacija</span>',
+                hero=dict(chip='📞 Javi nam se', h1='Autoškola Lukić: <span>kontakt i lokacija</span>',
                           lead='Pozovi, pošalji poruku ili svrati u Tina Ujevića 8. Rado odgovaramo na sva pitanja o obuci, ratama i kategorijama.', big='065',
                           cta='<a href="tel:+38765537043" class="btn btn-y">📞 Violeta 065 537 043</a><a href="tel:+38765803456" class="btn btn-g">📞 Dalibor 065 803 456</a>'),
                 body=body)
