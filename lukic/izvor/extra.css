@@ -794,3 +794,6 @@ h2.t em{background:none!important;color:#C2410C!important;padding:0!important}
 #mm a.mpdf{font-weight:800;color:#C2410C}
 @media(max-width:600px){.pdfsec{padding:32px 0!important}}
 .pdfsec .sub{margin-left:0!important;margin-right:0!important;max-width:640px}
+/* sličice umjesto natpisa PDF */
+.pdfk-i,.pdfhome .pdfk-i{--ik-acc:#C2410C;width:60px!important;height:60px!important;padding:0!important;background:#FFF3C4!important;border:1px solid #EAD9A0;border-radius:4px!important;overflow:hidden;display:block!important}
+.pdfk-i svg{display:block;width:100%;height:100%}
