@@ -1066,3 +1066,23 @@ h2.t em{background:none!important;color:#C2410C!important;padding:0!important}
 .bki,.av,.step::before,#st,.coin,.whl{border-radius:50%!important}
 .chip,.tag,.fs,.lt2,.ico,.btn,.card,.quick,.fq,.fn,.gi,.gi img,.post,.fbx,.appk,.pdfk,.pdfk-i,.appk-i{border-radius:6px!important}
 .chip,.tag,.fn{border-radius:4px!important}
+/* ===== Računar: "Zašto izabrati" s više zraka ===== */
+@media(min-width:601px){
+  .facts{max-width:none!important;margin-top:36px!important;gap:16px!important}
+  .facts li{padding:16px 18px!important;box-shadow:none!important}
+  .g4{grid-template-columns:repeat(2,1fr)!important;gap:20px!important;margin-top:24px!important}
+  .g4 .card{display:grid!important;grid-template-columns:52px 1fr;column-gap:20px;align-items:start;padding:26px 28px!important;box-shadow:none!important;border:1px solid var(--line)!important;min-height:0!important}
+  .g4 .card .ico{grid-row:1/span 2;width:52px!important;height:52px!important;margin:0!important;box-shadow:none!important;font-size:24px}
+  .g4 .card .ico .ic{width:24px;height:24px}
+  .g4 .card h3{margin:2px 0 6px!important;font-size:1.12rem}
+  .g4 .card p{margin:0!important;grid-column:2;font-size:.97rem;line-height:1.6}
+  #o-nama .ctr{margin-top:32px!important}
+}
+/* ikonice bez "3D" sjene na svim ekranima */
+.ico{box-shadow:none!important}
+@media(min-width:601px){
+  .g4{max-width:none!important;margin-inline:0!important}
+  .g4 .card{grid-template-rows:auto 1fr}
+  .g4 .card h3{align-self:end}
+  .g4 .card p{align-self:start}
+}
