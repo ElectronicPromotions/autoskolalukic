@@ -37,8 +37,8 @@ h1 em{{font-style:normal;color:#C2410C;display:block}}
 .s{{margin-top:26px;font-size:24px;font-weight:600;color:#3A3F47}}
 .s b{{color:#1F2329}}
 .u{{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:20px;font-weight:600;color:#5B616B;letter-spacing:.02em}}
-.car{{position:absolute;width:300px;height:auto;bottom:82px}}
-.l{{left:-14px}} .r{{right:-14px}}
+.car{{position:absolute;width:400px;height:auto;bottom:80px}}
+.l{{left:-34px}} .r{{right:-34px}}
 .line{{position:absolute;left:0;right:0;bottom:84px;border-top:2px solid #D9D4CC}}
 </style></head><body>
 {sym('lk','troc',A.LUKIC)}{sym('dp','arona',A.DRIVEPRO)}
