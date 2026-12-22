@@ -328,3 +328,28 @@ footer{margin-top:96px;background:var(--g);color:#fff}
   .fb{flex-direction:column;align-items:flex-start;gap:6px}
   .fb nav{gap:22px;margin-bottom:6px}
 }
+/* Aplikacija Driver Testovi BiH: kartica sa sličicom telefona */
+.app2{margin-top:28px;display:grid;grid-template-columns:150px 1fr;gap:36px;align-items:center;background:#fff;border:1px solid var(--line);padding:30px 36px}
+.app2-ill{background:#F4F1EC;display:flex;justify-content:center;padding:18px 0 0;align-self:stretch;align-items:flex-end;overflow:hidden}
+.app-ill{width:104px;height:auto;display:block;margin-bottom:-26px}
+.app2-k{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--o)}
+.app2 h3{font-size:26px;font-weight:800;margin-top:6px;letter-spacing:-.01em}
+.app2-t>p:not(.app2-k){margin-top:10px;color:var(--g2);max-width:620px}
+.app2 ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.app2 li{position:relative;padding-left:20px;font-size:15px;font-weight:600}
+.app2 li::before{content:"";position:absolute;left:0;top:.45em;width:10px;height:6px;border-left:2px solid var(--o);border-bottom:2px solid var(--o);transform:rotate(-45deg)}
+.app2-b{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.app2-b .btn{height:auto;min-height:56px;padding:8px 22px;gap:12px;justify-content:flex-start;text-align:left;line-height:1.15}
+.app2-b .btn span:not(.sr){display:flex;flex-direction:column;font-size:17px;font-weight:700}
+.app2-b .btn small{font-size:11.5px;font-weight:500;opacity:.9}
+@media (max-width:700px){
+  .app2{grid-template-columns:1fr;gap:20px;padding:22px 20px}
+  .app2-ill{height:150px}
+  .app-ill{width:92px;margin-bottom:-60px}
+  .app2 h3{font-size:22px}
+  .app2 ul{flex-direction:column;gap:6px}
+  .app2-b .btn{flex:1 1 140px}
+}
+.app2-ill{align-items:center!important;padding:18px 0!important}
+.app-ill{margin-bottom:0!important;width:96px}
+@media (max-width:700px){.app2-ill{height:auto!important;padding:16px 0!important}.app-ill{width:70px!important;margin-bottom:0!important}}
