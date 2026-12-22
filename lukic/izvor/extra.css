@@ -777,3 +777,20 @@ h2.t em{background:none!important;color:#C2410C!important;padding:0!important}
 }
 .team .av,.av{box-shadow:none!important}
 .team .av{flex:none}
+/* Ispitna pitanja (PDF) na početnoj, odmah ispod vrha */
+.pdfsec{background:#FFF8DB;border-top:1px solid #F3E3A0;border-bottom:1px solid #F3E3A0}
+.pdfsec h2.t,.pdfsec .sub{text-align:left}
+.pdfsec .sub{margin-top:8px}
+.pdfhome{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+@media(min-width:800px){.pdfhome{grid-template-columns:repeat(3,1fr)}}
+.pdfhome .pdfk{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #EAD9A0;border-radius:6px;padding:18px}
+.pdfhome .pdfk-i{flex:none;display:grid;place-items:center;width:48px;height:58px;border-radius:4px;background:#1A1A1A;color:#FFCC00;font-weight:900;font-size:.8rem;letter-spacing:.06em}
+.pdfhome .pdfk-b{min-width:0;flex:1}
+.pdfhome h3{margin:0 0 4px;font-size:1.05rem;font-weight:800}
+.pdfhome p{margin:0;font-size:.9rem;color:#4A4040;line-height:1.5}
+.pdfhome .pdfk-m{margin-top:6px;font-size:.82rem;font-weight:600}
+.pdfhome .pdfk-a{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.pdfhome .pdfk-a .btn{padding:9px 16px;font-size:.9rem;min-height:42px;width:auto!important;flex:1 1 110px}
+#mm a.mpdf{font-weight:800;color:#C2410C}
+@media(max-width:600px){.pdfsec{padding:32px 0!important}}
+.pdfsec .sub{margin-left:0!important;margin-right:0!important;max-width:640px}
