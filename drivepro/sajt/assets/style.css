@@ -1231,3 +1231,8 @@ main .btn,.fin .btn{white-space:normal!important}
 @media(max-width:599px){.prose .appk{flex-direction:column;gap:12px}.appk-a .btn{flex:1 1 150px;width:auto}}
 /* Naglašeni dio naslova: puna traka ispod teksta (bez prekida), ne preklapa slova pa kontrast ostaje čist */
 .hero h1 span,.phero h1 span,.faqa h2 em{text-decoration:none!important;background:linear-gradient(transparent 86%,var(--or-b) 86%,var(--or-b) 98%,transparent 98%)!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .04em}
+/* Hero naslov: više zraka između redova, naglašeni red odvojen od podnaslova */
+.hero h1{line-height:1.14!important;margin:22px 0 30px!important}
+.hero h1 span{display:inline-block;margin-top:.14em;line-height:1.12;padding-bottom:.1em;background-position:0 0!important}
+.phero h1{line-height:1.16}
+@media(max-width:600px){.hero h1{margin:16px 0 22px!important}.hero h1 span{margin-top:.1em}}
