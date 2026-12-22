@@ -312,3 +312,19 @@ footer{margin-top:96px;background:var(--g);color:#fff}
   .ins .t,.ins li:nth-child(3) .t{align-items:flex-start;margin-top:0;max-width:none}
   .ins em{border-top:0;padding-top:2px}
 }
+/* Logičan raspored kontakata: ime pa broj, brojevi poravnati u koloni */
+.ci .who{min-width:64px;font-size:14px}
+.ci{flex-wrap:nowrap}
+.ft a.ph{display:flex;gap:10px;align-items:baseline}
+.ft a.ph span{min-width:64px}
+.fb nav{order:0}
+@media (max-width:600px){
+  /* traka ispod vrha: naziv i adresa lijevo, broj kao dugme desno, u istom redu */
+  .strip .c{display:grid!important;grid-template-columns:1fr auto;grid-template-areas:"n p" "a p";align-items:center;gap:2px 14px;padding:14px 0!important}
+  .strip .c b{grid-area:n}
+  .strip .c span{grid-area:a;font-size:14px}
+  .strip .c a{grid-area:p;width:auto!important;margin:0!important;padding:10px 12px!important;border:1px solid var(--line);border-radius:4px;white-space:nowrap;font-size:15px}
+  /* podnožje: mreže, pa autorska prava i izrada stranice, svako u svom redu */
+  .fb{flex-direction:column;align-items:flex-start;gap:6px}
+  .fb nav{gap:22px;margin-bottom:6px}
+}

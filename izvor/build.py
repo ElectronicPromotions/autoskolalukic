@@ -135,7 +135,7 @@ def school_contacts(s, big=False):
     out.append(f'<p class="ci">{PIN}<span>{e(s["adresa"]) if s["adresa"] else uskoro("Adresa uskoro")}</span></p>')
     if s['telefoni']:
         for ime, n in s['telefoni']:
-            out.append(f'<p class="ci">{PHONE}<a href="{tel(n)}"><b>{e(n)}</b></a><span class="m">{e(ime)}</span></p>')
+            out.append(f'<p class="ci">{PHONE}<span class="m who">{e(ime)}</span><a href="{tel(n)}"><b>{e(n)}</b></a></p>')
     else:
         out.append(f'<p class="ci">{PHONE}{uskoro("Telefon uskoro")}</p>')
     if big:
@@ -148,7 +148,7 @@ def school_contacts(s, big=False):
 def footer():
     L, D = SKOLE['lukic'], SKOLE['drivepro']
     def col(s):
-        tels = ''.join(f'<a class="ph" href="{tel(n)}">{e(n)} <span>{e(i)}</span></a>' for i, n in s['telefoni']) or '<p>Kontakt uskoro</p>'
+        tels = ''.join(f'<a class="ph" href="{tel(n)}"><span>{e(i)}</span> {e(n)}</a>' for i, n in s['telefoni']) or '<p>Kontakt uskoro</p>'
         return f'<div><h4><a href="{s["url"]}">{e(s["naziv"])}</a></h4><p>{e(s["adresa"]) or "Adresa uskoro"}</p>{tels}</div>'
     soc = ''.join(f'<a href="{s["facebook"]}" rel="noopener">Facebook {e(s["naziv"].split()[-1])}</a>' for s in (L, D) if s['facebook'])
     return f'''<footer>
@@ -158,7 +158,7 @@ def footer():
 {col(L)}
 {col(D)}
 </div>
-<div class="fb"><span>© 2026 Autoškole Brčko</span><span>Izrada stranice: <a href="https://www.rbcweb.top/" target="_blank" rel="noopener" style="color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px">RbcWeb</a></span><nav aria-label="Društvene mreže">{soc}</nav></div>
+<div class="fb"><nav aria-label="Društvene mreže">{soc}</nav><span>© 2026 Autoškole Brčko</span><span>Izrada stranice: <a href="https://www.rbcweb.top/" target="_blank" rel="noopener" style="color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px">RbcWeb</a></span></div>
 </div>
 </footer>
 <script src="/assets/main.js" defer></script>
@@ -272,7 +272,7 @@ def home():
 <div class="sec-h"><h2 class="d">Kako do vozačke</h2><p>Redoslijed je isti u obje škole. Tačan spisak dokumenata potvrdi pozivom prije upisa.</p></div>
 <ol class="steps">{koraci}</ol>
 <div class="pay app" id="aplikacija">
-<div><h3 class="d">Aplikacija Driver Testovi – BiH</h3><p>Aplikacija za vježbanje testova za vozački ispit u BiH: pitanja iz propisa, raskrsnice, saobraćajni znakovi i prva pomoć, za kategorije A, B, C, D i T. Možeš učiti pitanje po pitanje ili uraditi simulaciju ispita s ograničenim vremenom. Preuzimanje je besplatno.</p></div>
+<div><h3 class="d">Aplikacija Driver&nbsp;Testovi&nbsp;–&nbsp;BiH</h3><p>Aplikacija za vježbanje testova za vozački ispit u BiH: pitanja iz propisa, raskrsnice, saobraćajni znakovi i prva pomoć, za kategorije A, B, C, D i T. Možeš učiti pitanje po pitanje ili uraditi simulaciju ispita s ograničenim vremenom. Preuzimanje je besplatno.</p></div>
 <div class="appb"><a class="btn" href="https://play.google.com/store/apps/details?id=com.drivertestovi" target="_blank" rel="noopener">Android<span class="sr">: Google Play (otvara se u novoj kartici)</span></a><a class="btn btn-d" href="https://apps.apple.com/app/id1588567492" target="_blank" rel="noopener">iPhone<span class="sr">: App Store (otvara se u novoj kartici)</span></a></div>
 </div>
 </section>
