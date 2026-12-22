@@ -1409,3 +1409,34 @@ h2.t em{background:none!important;color:var(--dp-a)!important;padding:0!importan
 }
 .team .av,.av{box-shadow:none!important}
 .team .av{flex:none}
+
+/* Ispitna pitanja (PDF) i potpis */
+.prose ul.pdfl{display:grid;gap:14px;margin:18px 0 8px}
+.prose ul.pdfl li.pdfk{padding:18px;display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 24px -18px rgba(0,0,0,.35)}
+.prose ul.pdfl li.pdfk::before{content:none}
+.pdfk-i{flex:0 0 auto;display:grid;place-items:center;width:52px;height:62px;border-radius:8px 6px 8px 8px;background:#1D4ED8;color:#fff;font-weight:900;font-size:.8rem;letter-spacing:.06em}
+.pdfk-b{min-width:0;flex:1}
+.prose .pdfk-b h3{margin:0 0 4px;font-size:1.08rem}
+.prose .pdfk-b p{margin:0}
+.prose .pdfk-b .pdfk-m{margin-top:6px;font-size:.86rem;color:#3A4570;font-weight:600}
+.pdfk-a{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.pdfk-a .btn{padding:10px 18px;font-size:.92rem;min-height:44px}
+@media(max-width:599px){.prose ul.pdfl li.pdfk{flex-direction:column;gap:12px}.pdfk-i{width:44px;height:52px}.pdfk-a .btn{flex:1 1 130px;width:auto}}
+
+/* Ispitna pitanja (PDF) na početnoj, odmah ispod vrha */
+.pdfsec{background:#F3F6FD;border-top:1px solid #DCE4F7;border-bottom:1px solid #DCE4F7}
+.pdfsec h2.t,.pdfsec .sub{text-align:left}
+.pdfsec .sub{margin-top:8px}
+.pdfhome{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+@media(min-width:800px){.pdfhome{grid-template-columns:repeat(3,1fr)}}
+.pdfhome .pdfk{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #DCE4F7;border-radius:6px;padding:18px}
+.pdfhome .pdfk-i{flex:none;display:grid;place-items:center;width:48px;height:58px;border-radius:4px;background:#1D4ED8;color:#fff;font-weight:900;font-size:.8rem;letter-spacing:.06em}
+.pdfhome .pdfk-b{min-width:0;flex:1}
+.pdfhome h3{margin:0 0 4px;font-size:1.05rem;font-weight:800}
+.pdfhome p{margin:0;font-size:.9rem;color:#3A4570;line-height:1.5}
+.pdfhome .pdfk-m{margin-top:6px;font-size:.82rem;font-weight:600}
+.pdfhome .pdfk-a{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.pdfhome .pdfk-a .btn{padding:9px 16px;font-size:.9rem;min-height:42px;width:auto!important;flex:1 1 110px}
+#mm a.mpdf{font-weight:800;color:#C2410C}
+@media(max-width:600px){.pdfsec{padding:32px 0!important}}
+.pdfsec .sub{margin-left:0!important;margin-right:0!important;max-width:640px}

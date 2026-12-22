@@ -45,7 +45,7 @@ KAT = [('/b-kategorija/', 'B kategorija', 'automobil'), ('/a-kategorija/', 'A ka
        ('/d-kategorija/', 'D kategorija', 'autobus')]
 ONAMA = [('/o-nama/', 'O nama'), ('/instruktori/', 'Instruktori'), ('/teorijska-nastava/', 'Teorijska nastava'),
          ('/galerija/', 'Galerija'), ('/pitanja/', 'Česta pitanja')]
-MAIN = [('/upis/', 'Upis'), ('/novosti/', 'Novosti'), ('/kontakt/', 'Kontakt')]
+MAIN = [('/teorijska-nastava/#ispitna-pitanja', 'Ispitna pitanja'), ('/upis/', 'Upis'), ('/novosti/', 'Novosti'), ('/kontakt/', 'Kontakt')]
 
 
 def cur(p, path):
@@ -56,10 +56,10 @@ def header(path):
     dd1 = ''.join(f'<a href="{p}"{cur(p,path)}>{n}</a>' for p, n in ONAMA)
     dd2 = ''.join(f'<a href="{p}"{cur(p,path)}>{n} <small>{s}</small></a>' for p, n, s in KAT) + f'<a href="/kategorije/"{cur("/kategorije/",path)}>Sve kategorije <small>pregled</small></a>'
     main = ''.join(f'<a href="{p}"{cur(p,path)}>{n}</a>' for p, n in MAIN)
-    mob = ('<a class="up" href="/__brcko__/">← Autoškole Brčko</a><a href="/">Početna</a>' + '<span class="mg">Obuka</span>' +
+    mob = ('<a class="up" href="/__brcko__/">← Autoškole Brčko</a><a href="/">Početna</a><a class="mpdf" href="/#ispitna-pitanja">Ispitna pitanja (PDF)</a>' + '<span class="mg">Obuka</span>' +
            ''.join(f'<a class="sub2" href="{p}"{cur(p,path)}>{n}</a>' for p, n, s in KAT) +
            f'<a class="sub2" href="/kategorije/">Sve kategorije</a><span class="mg">Autoškola</span>' +
-           ''.join(f'<a href="{p}"{cur(p,path)}>{n}</a>' for p, n in MAIN + ONAMA))
+           ''.join(f'<a href="{p}"{cur(p,path)}>{n}</a>' for p, n in MAIN[1:] + ONAMA))
     return f'''<!--H--><header id="hd">
   <div class="wrap hd">
     <a class="bkb" href="/__brcko__/" aria-label="Nazad na Autoškole Brčko" title="Nazad na Autoškole Brčko"><span class="bki"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></span><span class="bkt"><small>Nazad na</small><b>Autoškole Brčko</b></span></a><span class="bkd" aria-hidden="true"></span><a href="/" class="logo dpl" aria-label="Autoškola DrivePro, početna stranica">{LOGO}</a>
